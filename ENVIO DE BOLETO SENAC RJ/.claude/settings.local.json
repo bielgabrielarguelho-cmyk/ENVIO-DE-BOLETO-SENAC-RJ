@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python ler_acionamentos.py:*)",
+      "Bash(uv pip install:*)",
+      "Bash(python login_prisma_ra.py:*)",
+      "Bash(python -c:*)"
+    ]
+  }
+}

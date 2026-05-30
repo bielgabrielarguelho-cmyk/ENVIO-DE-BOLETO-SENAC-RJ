@@ -1,0 +1,3668 @@
+[
+  {
+    "nome": "TESTE PARCELADO AUTOMACAO",
+    "cpf": "013.851.188-81",
+    "data": "18/05/2026",
+    "email": "teste@teste.com",
+    "vencimento": "25/05/2026",
+    "historico": "Nome do Devedor: TESTE PARCELADO AUTOMACAO<BR>CPF/CNPJ: 013.851.888-10<BR>CRE/Contrato: TEST001, TEST002, TEST003<BR>Valor Total Atualizado: R$ 900,00<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 900,00<BR>Entrada de: R$ 300,00<BR>Quantidade de Parcelas: 3<BR>Valor das Parcelas: R$ 300,00<BR>Data de Vencimento: 25/05/2026<BR>WhatsApp: 21999999999<BR>E-mail: teste@teste.com<BR>Observações: REGISTRO DE TESTE PARA VALIDAR PARCELAMENTO",
+    "numero_cliente": "9999999",
+    "numero_parcelas": 3,
+    "endereco": {
+      "rua": "RUA TESTE, 123",
+      "bairro": "CENTRO",
+      "cep": "20040020",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "TEST001.0099999",
+        "vencimento": "25/05/2026",
+        "valor": "300,00",
+        "total": "300,00",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "TEST002.0099999",
+        "vencimento": "25/06/2026",
+        "valor": "300,00",
+        "total": "300,00",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "TEST003.0099999",
+        "vencimento": "25/07/2026",
+        "valor": "300,00",
+        "total": "300,00",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "ANA MARIA LOPES PAULO",
+    "cpf": "071.698.147-57",
+    "data": "13/05/2026",
+    "email": "anapaulomt@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: ANA MARIA LOPES PAULO<BR>CPF: 071.698.147-57<BR>TÍTULO: 310I1022638<BR>VALOR TOTAL ATUALIZADO: R$ 258,19<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 258,19<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anapaulomt@gmail.com <BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6165506",
+    "endereco": {
+      "rua": "TANCREDO NEVES, 36",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23016310",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1022638.0040696",
+        "vencimento": "20/05/2026",
+        "valor": "258,19",
+        "total": "258,19",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "MANOEL FERREIRA LEITE JUNIOR",
+    "cpf": "106.024.817-40",
+    "data": "14/05/2026",
+    "email": "anicetoalan01@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: MANOEL FERREIRA LEITE JUNIOR<BR>CPF: 106.024.817-40<BR>TÍTULO: 343I92705<BR>VALOR TOTAL ATUALIZADO: R$ 264,49<BR>DESCONTO: 100% JUROS E MULTA<BR>VALOR PROPOSTO:R$ 163,40<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anicetoalan01@gmail.com <BR>OBS:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5944534",
+    "endereco": {
+      "rua": "RUA BAZILEU MENES,72 CASA VIRADOURO MIRACEMA-RJ",
+      "bairro": "VIRADOURO",
+      "cep": "28460000",
+      "cidade": "MIRACEMA",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "343I92705.0040724",
+        "vencimento": "21/05/2026",
+        "valor": "163,40",
+        "total": "163,40",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "DANIEL SIDNEY PEREIRA DA SILVA",
+    "cpf": "114.368.627-60",
+    "data": "13/05/2026",
+    "email": "",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: DANIEL SIDNEY PEREIRA DA SILVA<BR>CPF: 114.368.627-60<BR>TÍTULO: 451I639351<BR>VALOR TOTAL ATUALIZADO: R$ 174,63<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 174,63<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21983042797<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330819",
+    "endereco": {
+      "rua": "RUA SERAFIM BRAGA,60 COELHO NETO RIO DE JANEIRO-R",
+      "bairro": "COELHO NETO",
+      "cep": "21511450",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "ALAN ANICETO PEREIRA",
+    "cpf": "117.169.507-16",
+    "data": "13/05/2026",
+    "email": "anicetoalan01@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: ALAN ANICETO PEREIRA<BR>CPF: 117.169.507-16<BR>TÍTULO: 310I1027217<BR>VALOR TOTAL ATUALIZADO: R$ 269,55<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 269,55<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anicetoalan01@gmail.com <BR>OBS:<BR>----------------------------------------------------------------------------------------------------------------------<BR>NOME: ALAN ANICETO PEREIRA<BR>CPF: 117.169.507-16<BR>TÍTULO: 310I1047995<BR>VALOR TOTAL ATUALIZADO: R$ 185,90<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 185,90<BR>VENCIMENTO:  20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anicetoalan01@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6318806",
+    "endereco": {
+      "rua": "ESTRADA GUANDU DO SAPE,1450 BL 11 AP 301 CAMPO GRA",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23095072",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1027217.0040698",
+        "vencimento": "20/05/2026",
+        "valor": "269,55",
+        "total": "269,55",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1047995.0040699",
+        "vencimento": "20/05/2026",
+        "valor": "185,90",
+        "total": "185,90",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "ELIANE ZAGO",
+    "cpf": "128.293.017-65",
+    "data": "13/05/2026",
+    "email": "",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: ELIANE ZAGO<BR>CPF: 128.293.017-65<BR>TÍTULO: 160I524136<BR>VALOR TOTAL ATUALIZADO: R$ 203,19<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 203,19<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21999915949<BR>OBS:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6174821",
+    "endereco": {
+      "rua": "AVENIDA NOSSA SENHORA DE COPACABANA 1077 3º ANDA",
+      "bairro": "COPACABANA",
+      "cep": "22060001",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "GEISE LIMA COUTINHO",
+    "cpf": "145.183.057-28",
+    "data": "14/05/2026",
+    "email": "anicetoalan01@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: GEISE LIMA COUTINHO<BR>CPF: 145.183.057-28<BR>TÍTULO: 396I244155<BR>VALOR TOTAL ATUALIZADO: R$ 239,53<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 239,53<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anicetoalan01@gmail.com <BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330893",
+    "endereco": {
+      "rua": "RUA AROLDO RIBEIRO ELIAS,667 CASA NOVA ESPERANÇA R",
+      "bairro": "NOVA ESPERANÃA",
+      "cep": "28890000",
+      "cidade": "RIO DAS OSTRAS",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "TATIANA CASTRO LELES RAMOS",
+    "cpf": "153.094.977-73",
+    "data": "13/05/2026",
+    "email": "",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: TATIANA CASTRO LELES RAMOS<BR>CPF: 153.094.977-73<BR>TÍTULO: 430I439506<BR>VALOR TOTAL ATUALIZADO: R$ 332,69<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 332,69<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 24993200383<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6318849",
+    "endereco": {
+      "rua": "RUA DAS HORTÊNCIAS,905 CIDADE ALEGRIA RESENDE-RJ",
+      "bairro": "CIDADE ALEGRIA",
+      "cep": "27525112",
+      "cidade": "RESENDE",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "BRIAN CESAR CARDOSO DA SILVA",
+    "cpf": "156.164.067-08",
+    "data": "14/05/2026",
+    "email": "Lauraoliveira02dias@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: BRIAN CESAR CARDOSO DA SILVA<BR>CPF: 156.164.067-08<BR>TÍTULO: 310I1048603<BR>VALOR TOTAL ATUALIZADO: R$ 275,28<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 275,28<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: Lauraoliveira02dias@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330881",
+    "endereco": {
+      "rua": "RUA BELISÁRIO DOS SANTOS,43 CASA CAMPO GRANDE RIO",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23055250",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1048603.0040729",
+        "vencimento": "21/05/2026",
+        "valor": "275,28",
+        "total": "275,28",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "GABRIEL MAX LEBLON MACHADO DA CRUZ",
+    "cpf": "184.597.917-69",
+    "data": "14/05/2026",
+    "email": "Gabriellebloncruz@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: GABRIEL MAX LEBLON MACHADO DA CRUZ<BR>CPF: 184.597.917-69<BR>TÍTULO: 160I523733<BR>VALOR TOTAL ATUALIZADO: R$ 319,84<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 319,84<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: Gabriellebloncruz@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330874",
+    "endereco": {
+      "rua": "LADEIRA DO BARROSO,166 GAMBOA RIO DE JANEIRO-RJ",
+      "bairro": "GAMBOA",
+      "cep": "20221310",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "160I523733.0040727",
+        "vencimento": "21/05/2026",
+        "valor": "319,84",
+        "total": "319,84",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "JEFERSON MENEZ ALVES",
+    "cpf": "191.476.337-86",
+    "data": "13/05/2026",
+    "email": "Jefersonmenez08315@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: JEFERSON MENEZ ALVES<BR>CPF: 191.476.337-86<BR>TÍTULO: 190I303442 / 190I303443<BR>VALOR TOTAL ATUALIZADO: R$ 561,35<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 561,35<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: Jefersonmenez08315@gmail.com<BR>OBS:",
+    "numero_cliente": "5934422",
+    "endereco": {
+      "rua": "RUA WALDEMAR RIBEIRO,225 FUNDOS CENTRO SAO JOAO",
+      "bairro": "CENTRO",
+      "cep": "25525060",
+      "cidade": "SAO JOAO DE MERITI",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "190I303443.0040706",
+        "vencimento": "20/05/2026",
+        "valor": "561,35",
+        "total": "561,35",
+        "tc": "NOV"
+      }
+    ],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "190I303409",
+        "vencimento": "20/01/2026",
+        "valor": "268,59",
+        "total": "284,26",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "190I303410",
+        "vencimento": "20/02/2026",
+        "valor": "268,59",
+        "total": "281,48",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "190I303411",
+        "vencimento": "20/03/2026",
+        "valor": "268,59",
+        "total": "278,97",
+        "tc": "CONT"
+      }
+    ]
+  },
+  {
+    "nome": "DEBORA RENATA DA COSTA SANTO",
+    "cpf": "102.898.537-10",
+    "data": "14/05/2026",
+    "email": "renatad778@gmail.com",
+    "vencimento": "15/05/2026",
+    "historico": "Nome do Devedor: DEBORA RENATA DA COSTA SANTO<BR>CPF/CNPJ: 102.898.537-10<BR>CRE/Contrato: 310I1030013.0040734<BR>Valor Total Atualizado: R$ 140,91<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 140,91<BR>Data de Vencimento: 15/05/2026<BR>WhatsApp: 21 99232-7321<BR>E-mail: renatad778@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6108279",
+    "endereco": {
+      "rua": "RUA NOVE,110 CAMPO GRANDE RIO DE JANEIRO-RJ",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23067060",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1030013.0040734",
+        "vencimento": "15/05/2026",
+        "valor": "140,91",
+        "total": "140,91",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "TAIS MAMED DE ASSIS DE VASCONCELOS",
+    "cpf": "072.453.837-23",
+    "data": "14/05/2026",
+    "email": "t.mamed77@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "Nome do Devedor: TAIS MAMED DE ASSIS DE VASCONCELOS<BR>CPF/CNPJ: 072.453.837-23<BR>CRE/Contrato: 181I475692, 181I475694<BR>Valor Total Atualizado: R$ 2.442,34<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 2.442,34<BR>Entrada de: R$ 732,70<BR>Quantidade de Parcelas: 5<BR>Valor das Parcelas: R$ 341,93<BR>Data de Vencimento: 21/05/2026<BR>WhatsApp: 21971499193<BR>E-mail: t.mamed77@gmail.com<BR>Observações:",
+    "numero_cliente": "5490274",
+    "endereco": {
+      "rua": "EST PAUFERRO,231",
+      "bairro": "PECHINCHA",
+      "cep": "22743050",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/05/2026",
+        "valor": "732,70",
+        "total": "732,70",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/06/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/07/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/08/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/09/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/10/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "ELEN CRISTINA DA COSTA E SILVA",
+    "cpf": "108.228.857-86",
+    "data": "13/05/2026",
+    "email": "analeticiacostta09@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "Nome do Devedor: ELEN CRISTINA DA COSTA E SILVA<BR>CPF/CNPJ: 108.228.857-86<BR>CRE/Contrato: 310I1006698, 310I1006699<BR>Valor Total Atualizado: R$ 503,85<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 503,85<BR>Data de Vencimento: 20/05/2026<BR>WhatsApp: 21994583966<BR>E-mail: analeticiacostta09@gmail.com<BR>Observações:<BR> Transferencia de  para 901",
+    "numero_cliente": "6255887",
+    "endereco": {
+      "rua": "RUA NOVA ERA,SN CAMPO GRANDE RIO DE JANEIRO-RJ",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23070300",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1006699.0040713",
+        "vencimento": "20/05/2026",
+        "valor": "503,85",
+        "total": "503,85",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "SEBASTIAO RODRIGO DOS SANTOS",
+    "cpf": "762.572.746-72",
+    "data": "14/05/2026",
+    "email": "sebastiaorodrigues545@yahoo.com",
+    "vencimento": "16/05/2026",
+    "historico": "Nome do Devedor: SEBASTIAO RODRIGO DOS SANTOS<BR>CPF/CNPJ: 762.572.746-72<BR>CRE/Contrato: 310I885903//310I885904<BR>Valor Total Atualizado: R$ 419,97<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 172,36<BR>Data de Vencimento: 16/05/2026<BR>WhatsApp: .<BR>E-mail: sebastiaorodrigues545@yahoo.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5937519",
+    "endereco": {
+      "rua": "RUA MARIO MENDES,98 AP403 SENADOR VASCONCELOS RI",
+      "bairro": "SENADOR VASCONCELOS",
+      "cep": "23013530",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I885903",
+        "vencimento": "20/04/2022",
+        "valor": "139,00",
+        "total": "210,63",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I885904",
+        "vencimento": "20/05/2022",
+        "valor": "139,00",
+        "total": "209,24",
+        "tc": "CONT"
+      }
+    ]
+  },
+  {
+    "nome": "LEONARDO LAURINDO MACEDO",
+    "cpf": "072.299.367-64",
+    "data": "14/05/2026",
+    "email": "leonardomacedo842@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "Nome do Devedor: LEONARDO LAURINDO MACEDO<BR>CPF/CNPJ: 072.299.367-64<BR>CRE/Contrato: 330I320196<BR>Valor Total Atualizado: R$ 232,11<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 165,36<BR>Data de Vencimento: 21/05/2026<BR>WhatsApp: 22 99904-5452<BR>E-mail: leonardomacedo842@gmail.com<BR>Observações:<BR> Transferencia de 941 para 901",
+    "numero_cliente": "5945098",
+    "endereco": {
+      "rua": "RUA BARTOLOMEU LIZANDRO,14 PARQUE SAO MATEUS CA",
+      "bairro": "PARQUE SAO MATEUS",
+      "cep": "28060216",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I320196.0040731",
+        "vencimento": "21/05/2026",
+        "valor": "165,36",
+        "total": "165,36",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "ADRIANA LUCIO DA ROZA",
+    "cpf": "038.119.107-95",
+    "data": "14/05/2026",
+    "email": "adrianalucio73@yahoo.com.br",
+    "vencimento": "15/05/2026",
+    "historico": "Nome do Devedor: ADRIANA LUCIO DA ROZA<BR>CPF/CNPJ: 038.119.107-95<BR>CRE/Contrato: 310I948473,310I948474,310I948475,310I948476<BR>Valor Total Atualizado: R$ 1.230,54<BR>Desconto Principal: 60,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 802,97<BR>Data de Vencimento: 15/05/2026<BR>WhatsApp: 21 97673-2146<BR>E-mail: adrianalucio73@yahoo.com.br<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5935892",
+    "endereco": {
+      "rua": "ESTRADA DA AGUA BRANCA, BANGU RIO DE JANEIRO-RJ",
+      "bairro": "BANGU",
+      "cep": "21862371",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I948476.0040733",
+        "vencimento": "15/05/2026",
+        "valor": "802,97",
+        "total": "802,97",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "MAURICIO LUIZ DO NASCIMENTO DE SOUZA",
+    "cpf": "151.896.237-85",
+    "data": "13/05/2026",
+    "email": "mauriciogutemberg20@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: MAURICIO LUIZ DO NASCIMENTO DE SOUZA<BR>CPF: 151.896.237-85<BR>TÍTULO: 381I270860,381I270861<BR>VALOR TOTAL ATUALIZADO: R$ 385,68<BR>DESCONTO: 100% PRINCIPAL 100% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 172,28<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: (21) 99128-6779 / mauriciogutemberg20@gmail.com<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5941170",
+    "endereco": {
+      "rua": "RUA DOM MANUEL,210 JARDIM IMPERIO NOVA IGUACU-R",
+      "bairro": "JARDIM IMPERIO",
+      "cep": "26225560",
+      "cidade": "NOVA IGUACU",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "381I264050.0040720",
+        "vencimento": "20/05/2026",
+        "valor": "180,42",
+        "total": "180,42",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "381I270861.0040719",
+        "vencimento": "20/05/2026",
+        "valor": "172,28",
+        "total": "172,28",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "MAURICIO LUIZ DO NASCIMENTO DE SOUZA",
+    "cpf": "151.896.237-85",
+    "data": "13/05/2026",
+    "email": "mauriciogutemberg20@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: MAURICIO LUIZ DO NASCIMENTO DE SOUZA<BR>CPF: 151.896.237-85<BR>TÍTULO: 381I264050<BR>VALOR TOTAL ATUALIZADO: R$ 408,37<BR>DESCONTO: 100% PRINCIPAL 100% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 180,42<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: (21) 99128-6779 / mauriciogutemberg20@gmail.com<BR>OBS:",
+    "numero_cliente": "5941170",
+    "endereco": {
+      "rua": "RUA DOM MANUEL,210 JARDIM IMPERIO NOVA IGUACU-R",
+      "bairro": "JARDIM IMPERIO",
+      "cep": "26225560",
+      "cidade": "NOVA IGUACU",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "381I264050.0040720",
+        "vencimento": "20/05/2026",
+        "valor": "180,42",
+        "total": "180,42",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "381I270861.0040719",
+        "vencimento": "20/05/2026",
+        "valor": "172,28",
+        "total": "172,28",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "RAYANE MALAFAIA DA SILVA TEIXEIRA",
+    "cpf": "173.837.247-20",
+    "data": "14/05/2026",
+    "email": "Pbvrayane@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: RAYANE MALAFAIA DA SILVA TEIXEIRA<BR>CPF: 173.837.247-20<BR>TÍTULO: 330I377199<BR>VALOR TOTAL ATUALIZADO: R$ 349,05<BR>DESCONTO: 0% PRINCIPAL 0% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 349,05<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 22 99262-7546 / Pbvrayane@gmail.com<BR>OBS: boleto",
+    "numero_cliente": "6076413",
+    "endereco": {
+      "rua": "RUA DOUTOR SÍLVIO CARDOSO TAVARES,23 PARQUE SANTA",
+      "bairro": "PARQUE SANTA HELENA",
+      "cep": "28060090",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I377196.0039132",
+        "vencimento": "12/03/2026",
+        "valor": "121,86",
+        "total": "126,90",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I377196.0039132",
+        "vencimento": "12/04/2026",
+        "valor": "121,86",
+        "total": "125,64",
+        "tc": "NOV"
+      }
+    ],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I377199",
+        "vencimento": "20/03/2026",
+        "valor": "336,17",
+        "total": "349,17",
+        "tc": "CONT"
+      }
+    ]
+  },
+  {
+    "nome": "LAIS DE ALMEIDA CUNHA",
+    "cpf": "149.478.397-59",
+    "data": "14/05/2026",
+    "email": "",
+    "vencimento": "19/05/2026",
+    "historico": "NOME: LAIS DE ALMEIDA CUNHA<BR>CPF: 149.478.397-59<BR>TÍTULO: 500I676495<BR>VALOR TOTAL ATUALIZADO: R$ 298,19<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 298,19<BR>VENCIMENTO: 19/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21969829631<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6053847",
+    "endereco": {
+      "rua": "RUA VINTE E QUATRO DE MAIO,316 RIACHUELO RIO DE J",
+      "bairro": "RIACHUELO",
+      "cep": "20950090",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "500I676496.0040704",
+        "vencimento": "19/05/2026",
+        "valor": "295,24",
+        "total": "295,24",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "ROSIMAR DA SILVA BARROS",
+    "cpf": "037.571.777-38",
+    "data": "14/05/2026",
+    "email": "",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: ROSIMAR DA SILVA BARROS<BR>CPF: 037.571.777-38<BR>TÍTULO: 430I437276<BR>VALOR TOTAL ATUALIZADO: R$ 110,35<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 110,35<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21991849478<BR>OBS:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6197885",
+    "endereco": {
+      "rua": "RUA JOÃO FERREIRA PINTO,405 APT 102 JARDIM JALISCO",
+      "bairro": "JARDIM JALISCO",
+      "cep": "27510071",
+      "cidade": "RESENDE",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "FERNANDA SANTIAGO DOS SANTOS SOARES",
+    "cpf": "052.546.787-47",
+    "data": "13/05/2026",
+    "email": "",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: FERNANDA SANTIAGO DOS SANTOS SOARES<BR>CPF: 052.546.787-47<BR>TÍTULO: 130I689157<BR>VALOR TOTAL ATUALIZADO: R$ 382,41<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 382,41<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21979537159<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6100413",
+    "endereco": {
+      "rua": "AVENIDA PAULO DE FRONTIN,730 BLOCO 2 APT 303 RIO C",
+      "bairro": "RIO COMPRIDO",
+      "cep": "20261243",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "ANA MARIA LOPES PAULO",
+    "cpf": "071.698.147-57",
+    "data": "13/05/2026",
+    "email": "anapaulomt@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: ANA MARIA LOPES PAULO<BR>CPF: 071.698.147-57<BR>TÍTULO: 310I1022638<BR>VALOR TOTAL ATUALIZADO: R$ 258,19<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 258,19<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anapaulomt@gmail.com <BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6165506",
+    "endereco": {
+      "rua": "TANCREDO NEVES, 36",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23016310",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1022638.0040696",
+        "vencimento": "20/05/2026",
+        "valor": "258,19",
+        "total": "258,19",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "MANOEL FERREIRA LEITE JUNIOR",
+    "cpf": "106.024.817-40",
+    "data": "14/05/2026",
+    "email": "anicetoalan01@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: MANOEL FERREIRA LEITE JUNIOR<BR>CPF: 106.024.817-40<BR>TÍTULO: 343I92705<BR>VALOR TOTAL ATUALIZADO: R$ 264,49<BR>DESCONTO: 100% JUROS E MULTA<BR>VALOR PROPOSTO:R$ 163,40<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anicetoalan01@gmail.com <BR>OBS:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5944534",
+    "endereco": {
+      "rua": "RUA BAZILEU MENES,72 CASA VIRADOURO MIRACEMA-RJ",
+      "bairro": "VIRADOURO",
+      "cep": "28460000",
+      "cidade": "MIRACEMA",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "343I92705.0040724",
+        "vencimento": "21/05/2026",
+        "valor": "163,40",
+        "total": "163,40",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "DANIEL SIDNEY PEREIRA DA SILVA",
+    "cpf": "114.368.627-60",
+    "data": "13/05/2026",
+    "email": "",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: DANIEL SIDNEY PEREIRA DA SILVA<BR>CPF: 114.368.627-60<BR>TÍTULO: 451I639351<BR>VALOR TOTAL ATUALIZADO: R$ 174,63<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 174,63<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21983042797<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330819",
+    "endereco": {
+      "rua": "RUA SERAFIM BRAGA,60 COELHO NETO RIO DE JANEIRO-R",
+      "bairro": "COELHO NETO",
+      "cep": "21511450",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "ALAN ANICETO PEREIRA",
+    "cpf": "117.169.507-16",
+    "data": "13/05/2026",
+    "email": "anicetoalan01@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: ALAN ANICETO PEREIRA<BR>CPF: 117.169.507-16<BR>TÍTULO: 310I1027217<BR>VALOR TOTAL ATUALIZADO: R$ 269,55<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 269,55<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anicetoalan01@gmail.com <BR>OBS:<BR>----------------------------------------------------------------------------------------------------------------------<BR>NOME: ALAN ANICETO PEREIRA<BR>CPF: 117.169.507-16<BR>TÍTULO: 310I1047995<BR>VALOR TOTAL ATUALIZADO: R$ 185,90<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 185,90<BR>VENCIMENTO:  20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anicetoalan01@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6318806",
+    "endereco": {
+      "rua": "ESTRADA GUANDU DO SAPE,1450 BL 11 AP 301 CAMPO GRA",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23095072",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1027217.0040698",
+        "vencimento": "20/05/2026",
+        "valor": "269,55",
+        "total": "269,55",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1047995.0040699",
+        "vencimento": "20/05/2026",
+        "valor": "185,90",
+        "total": "185,90",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "ELIANE ZAGO",
+    "cpf": "128.293.017-65",
+    "data": "13/05/2026",
+    "email": "",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: ELIANE ZAGO<BR>CPF: 128.293.017-65<BR>TÍTULO: 160I524136<BR>VALOR TOTAL ATUALIZADO: R$ 203,19<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 203,19<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21999915949<BR>OBS:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6174821",
+    "endereco": {
+      "rua": "AVENIDA NOSSA SENHORA DE COPACABANA 1077 3º ANDA",
+      "bairro": "COPACABANA",
+      "cep": "22060001",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "GEISE LIMA COUTINHO",
+    "cpf": "145.183.057-28",
+    "data": "14/05/2026",
+    "email": "anicetoalan01@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: GEISE LIMA COUTINHO<BR>CPF: 145.183.057-28<BR>TÍTULO: 396I244155<BR>VALOR TOTAL ATUALIZADO: R$ 239,53<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 239,53<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: anicetoalan01@gmail.com <BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330893",
+    "endereco": {
+      "rua": "AVENIDA NOSSA SENHORA DE COPACABANA 1077 3º ANDA",
+      "bairro": "COPACABANA",
+      "cep": "22060001",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "TATIANA CASTRO LELES RAMOS",
+    "cpf": "153.094.977-73",
+    "data": "13/05/2026",
+    "email": "",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: TATIANA CASTRO LELES RAMOS<BR>CPF: 153.094.977-73<BR>TÍTULO: 430I439506<BR>VALOR TOTAL ATUALIZADO: R$ 332,69<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 332,69<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 24993200383<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6318849",
+    "endereco": {
+      "rua": "RUA DAS HORTÊNCIAS,905 CIDADE ALEGRIA RESENDE-RJ",
+      "bairro": "CIDADE ALEGRIA",
+      "cep": "27525112",
+      "cidade": "RESENDE",
+      "estado": "RJ"
+    },
+    "novacao": []
+  },
+  {
+    "nome": "BRIAN CESAR CARDOSO DA SILVA",
+    "cpf": "156.164.067-08",
+    "data": "14/05/2026",
+    "email": "Lauraoliveira02dias@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: BRIAN CESAR CARDOSO DA SILVA<BR>CPF: 156.164.067-08<BR>TÍTULO: 310I1048603<BR>VALOR TOTAL ATUALIZADO: R$ 275,28<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 275,28<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: Lauraoliveira02dias@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330881",
+    "endereco": {
+      "rua": "RUA BELISÁRIO DOS SANTOS,43 CASA CAMPO GRANDE RIO",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23055250",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1048603.0040729",
+        "vencimento": "21/05/2026",
+        "valor": "275,28",
+        "total": "275,28",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "GABRIEL MAX LEBLON MACHADO DA CRUZ",
+    "cpf": "184.597.917-69",
+    "data": "14/05/2026",
+    "email": "Gabriellebloncruz@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "NOME: GABRIEL MAX LEBLON MACHADO DA CRUZ<BR>CPF: 184.597.917-69<BR>TÍTULO: 160I523733<BR>VALOR TOTAL ATUALIZADO: R$ 319,84<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 319,84<BR>VENCIMENTO: 21/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: Gabriellebloncruz@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330874",
+    "endereco": {
+      "rua": "LADEIRA DO BARROSO,166 GAMBOA RIO DE JANEIRO-RJ",
+      "bairro": "GAMBOA",
+      "cep": "20221310",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "160I523733.0040727",
+        "vencimento": "21/05/2026",
+        "valor": "319,84",
+        "total": "319,84",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "JEFERSON MENEZ ALVES",
+    "cpf": "191.476.337-86",
+    "data": "13/05/2026",
+    "email": "Jefersonmenez08315@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: JEFERSON MENEZ ALVES<BR>CPF: 191.476.337-86<BR>TÍTULO: 190I303442 / 190I303443<BR>VALOR TOTAL ATUALIZADO: R$ 561,35<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 561,35<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: Jefersonmenez08315@gmail.com<BR>OBS:",
+    "numero_cliente": "5934422",
+    "endereco": {
+      "rua": "RUA WALDEMAR RIBEIRO,225 FUNDOS CENTRO SAO JOAO",
+      "bairro": "CENTRO",
+      "cep": "25525060",
+      "cidade": "SAO JOAO DE MERITI",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "190I303443.0040706",
+        "vencimento": "20/05/2026",
+        "valor": "561,35",
+        "total": "561,35",
+        "tc": "NOV"
+      }
+    ],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "190I303409",
+        "vencimento": "20/01/2026",
+        "valor": "268,59",
+        "total": "284,26",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "190I303410",
+        "vencimento": "20/02/2026",
+        "valor": "268,59",
+        "total": "281,48",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "190I303411",
+        "vencimento": "20/03/2026",
+        "valor": "268,59",
+        "total": "278,97",
+        "tc": "CONT"
+      }
+    ]
+  },
+  {
+    "nome": "DEBORA RENATA DA COSTA SANTO",
+    "cpf": "102.898.537-10",
+    "data": "14/05/2026",
+    "email": "renatad778@gmail.com",
+    "vencimento": "15/05/2026",
+    "historico": "Nome do Devedor: DEBORA RENATA DA COSTA SANTO<BR>CPF/CNPJ: 102.898.537-10<BR>CRE/Contrato: 310I1030013.0040734<BR>Valor Total Atualizado: R$ 140,91<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 140,91<BR>Data de Vencimento: 15/05/2026<BR>WhatsApp: 21 99232-7321<BR>E-mail: renatad778@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6108279",
+    "endereco": {
+      "rua": "RUA NOVE,110 CAMPO GRANDE RIO DE JANEIRO-RJ",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23067060",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1030013.0040734",
+        "vencimento": "15/05/2026",
+        "valor": "140,91",
+        "total": "140,91",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "TAIS MAMED DE ASSIS DE VASCONCELOS",
+    "cpf": "072.453.837-23",
+    "data": "14/05/2026",
+    "email": "t.mamed77@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "Nome do Devedor: TAIS MAMED DE ASSIS DE VASCONCELOS<BR>CPF/CNPJ: 072.453.837-23<BR>CRE/Contrato: 181I475692, 181I475694<BR>Valor Total Atualizado: R$ 2.442,34<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 2.442,34<BR>Entrada de: R$ 732,70<BR>Quantidade de Parcelas: 5<BR>Valor das Parcelas: R$ 341,93<BR>Data de Vencimento: 21/05/2026<BR>WhatsApp: 21971499193<BR>E-mail: t.mamed77@gmail.com<BR>Observações:",
+    "numero_cliente": "5490274",
+    "endereco": {
+      "rua": "EST PAUFERRO,231",
+      "bairro": "PECHINCHA",
+      "cep": "22743050",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/05/2026",
+        "valor": "732,70",
+        "total": "732,70",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/06/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/07/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/08/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/09/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I475694.0040732",
+        "vencimento": "21/10/2026",
+        "valor": "341,93",
+        "total": "341,93",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "ELEN CRISTINA DA COSTA E SILVA",
+    "cpf": "108.228.857-86",
+    "data": "13/05/2026",
+    "email": "analeticiacostta09@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "Nome do Devedor: ELEN CRISTINA DA COSTA E SILVA<BR>CPF/CNPJ: 108.228.857-86<BR>CRE/Contrato: 310I1006698, 310I1006699<BR>Valor Total Atualizado: R$ 503,85<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 503,85<BR>Data de Vencimento: 20/05/2026<BR>WhatsApp: 21994583966<BR>E-mail: analeticiacostta09@gmail.com<BR>Observações:<BR> Transferencia de  para 901",
+    "numero_cliente": "6255887",
+    "endereco": {
+      "rua": "RUA NOVA ERA,SN CAMPO GRANDE RIO DE JANEIRO-RJ",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23070300",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1006699.0040713",
+        "vencimento": "20/05/2026",
+        "valor": "503,85",
+        "total": "503,85",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "SEBASTIAO RODRIGO DOS SANTOS",
+    "cpf": "762.572.746-72",
+    "data": "14/05/2026",
+    "email": "sebastiaorodrigues545@yahoo.com",
+    "vencimento": "16/05/2026",
+    "historico": "Nome do Devedor: SEBASTIAO RODRIGO DOS SANTOS<BR>CPF/CNPJ: 762.572.746-72<BR>CRE/Contrato: 310I885903//310I885904<BR>Valor Total Atualizado: R$ 419,97<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 172,36<BR>Data de Vencimento: 16/05/2026<BR>WhatsApp: .<BR>E-mail: sebastiaorodrigues545@yahoo.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5937519",
+    "endereco": {
+      "rua": "RUA MARIO MENDES,98 AP403 SENADOR VASCONCELOS RI",
+      "bairro": "SENADOR VASCONCELOS",
+      "cep": "23013530",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I885903",
+        "vencimento": "20/04/2022",
+        "valor": "139,00",
+        "total": "210,63",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I885904",
+        "vencimento": "20/05/2022",
+        "valor": "139,00",
+        "total": "209,24",
+        "tc": "CONT"
+      }
+    ]
+  },
+  {
+    "nome": "LEONARDO LAURINDO MACEDO",
+    "cpf": "072.299.367-64",
+    "data": "14/05/2026",
+    "email": "leonardomacedo842@gmail.com",
+    "vencimento": "21/05/2026",
+    "historico": "Nome do Devedor: LEONARDO LAURINDO MACEDO<BR>CPF/CNPJ: 072.299.367-64<BR>CRE/Contrato: 330I320196<BR>Valor Total Atualizado: R$ 232,11<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 165,36<BR>Data de Vencimento: 21/05/2026<BR>WhatsApp: 22 99904-5452<BR>E-mail: leonardomacedo842@gmail.com<BR>Observações:<BR> Transferencia de 941 para 901",
+    "numero_cliente": "5945098",
+    "endereco": {
+      "rua": "RUA BARTOLOMEU LIZANDRO,14 PARQUE SAO MATEUS CA",
+      "bairro": "PARQUE SAO MATEUS",
+      "cep": "28060216",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I320196.0040731",
+        "vencimento": "21/05/2026",
+        "valor": "165,36",
+        "total": "165,36",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "ADRIANA LUCIO DA ROZA",
+    "cpf": "038.119.107-95",
+    "data": "14/05/2026",
+    "email": "adrianalucio73@yahoo.com.br",
+    "vencimento": "15/05/2026",
+    "historico": "Nome do Devedor: ADRIANA LUCIO DA ROZA<BR>CPF/CNPJ: 038.119.107-95<BR>CRE/Contrato: 310I948473,310I948474,310I948475,310I948476<BR>Valor Total Atualizado: R$ 1.230,54<BR>Desconto Principal: 60,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 802,97<BR>Data de Vencimento: 15/05/2026<BR>WhatsApp: 21 97673-2146<BR>E-mail: adrianalucio73@yahoo.com.br<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5935892",
+    "endereco": {
+      "rua": "ESTRADA DA AGUA BRANCA, BANGU RIO DE JANEIRO-RJ",
+      "bairro": "BANGU",
+      "cep": "21862371",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I948476.0040733",
+        "vencimento": "15/05/2026",
+        "valor": "802,97",
+        "total": "802,97",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "MAURICIO LUIZ DO NASCIMENTO DE SOUZA",
+    "cpf": "151.896.237-85",
+    "data": "13/05/2026",
+    "email": "mauriciogutemberg20@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: MAURICIO LUIZ DO NASCIMENTO DE SOUZA<BR>CPF: 151.896.237-85<BR>TÍTULO: 381I270860,381I270861<BR>VALOR TOTAL ATUALIZADO: R$ 385,68<BR>DESCONTO: 100% PRINCIPAL 100% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 172,28<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: (21) 99128-6779 / mauriciogutemberg20@gmail.com<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5941170",
+    "endereco": {
+      "rua": "RUA DOM MANUEL,210 JARDIM IMPERIO NOVA IGUACU-R",
+      "bairro": "JARDIM IMPERIO",
+      "cep": "26225560",
+      "cidade": "NOVA IGUACU",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "381I264050.0040720",
+        "vencimento": "20/05/2026",
+        "valor": "180,42",
+        "total": "180,42",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "381I270861.0040719",
+        "vencimento": "20/05/2026",
+        "valor": "172,28",
+        "total": "172,28",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "MAURICIO LUIZ DO NASCIMENTO DE SOUZA",
+    "cpf": "151.896.237-85",
+    "data": "13/05/2026",
+    "email": "mauriciogutemberg20@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: MAURICIO LUIZ DO NASCIMENTO DE SOUZA<BR>CPF: 151.896.237-85<BR>TÍTULO: 381I264050<BR>VALOR TOTAL ATUALIZADO: R$ 408,37<BR>DESCONTO: 100% PRINCIPAL 100% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 180,42<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: (21) 99128-6779 / mauriciogutemberg20@gmail.com<BR>OBS:",
+    "numero_cliente": "5941170",
+    "endereco": {
+      "rua": "RUA DOM MANUEL,210 JARDIM IMPERIO NOVA IGUACU-R",
+      "bairro": "JARDIM IMPERIO",
+      "cep": "26225560",
+      "cidade": "NOVA IGUACU",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "381I264050.0040720",
+        "vencimento": "20/05/2026",
+        "valor": "180,42",
+        "total": "180,42",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "381I270861.0040719",
+        "vencimento": "20/05/2026",
+        "valor": "172,28",
+        "total": "172,28",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "RAYANE MALAFAIA DA SILVA TEIXEIRA",
+    "cpf": "173.837.247-20",
+    "data": "14/05/2026",
+    "email": "Pbvrayane@gmail.com",
+    "vencimento": "20/05/2026",
+    "historico": "NOME: RAYANE MALAFAIA DA SILVA TEIXEIRA<BR>CPF: 173.837.247-20<BR>TÍTULO: 330I377199<BR>VALOR TOTAL ATUALIZADO: R$ 349,05<BR>DESCONTO: 0% PRINCIPAL 0% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 349,05<BR>VENCIMENTO: 20/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 22 99262-7546 / Pbvrayane@gmail.com<BR>OBS: boleto",
+    "numero_cliente": "6076413",
+    "endereco": {
+      "rua": "RUA DOUTOR SÍLVIO CARDOSO TAVARES,23 PARQUE SANTA",
+      "bairro": "PARQUE SANTA HELENA",
+      "cep": "28060090",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I377196.0039132",
+        "vencimento": "12/03/2026",
+        "valor": "121,86",
+        "total": "126,90",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I377196.0039132",
+        "vencimento": "12/04/2026",
+        "valor": "121,86",
+        "total": "125,64",
+        "tc": "NOV"
+      }
+    ],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I377199",
+        "vencimento": "20/03/2026",
+        "valor": "336,17",
+        "total": "349,17",
+        "tc": "CONT"
+      }
+    ]
+  },
+  {
+    "nome": "LAIS DE ALMEIDA CUNHA",
+    "cpf": "149.478.397-59",
+    "data": "14/05/2026",
+    "email": "",
+    "vencimento": "19/05/2026",
+    "historico": "NOME: LAIS DE ALMEIDA CUNHA<BR>CPF: 149.478.397-59<BR>TÍTULO: 500I676495<BR>VALOR TOTAL ATUALIZADO: R$ 298,19<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 298,19<BR>VENCIMENTO: 19/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21969829631<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6053847",
+    "endereco": {
+      "rua": "RUA VINTE E QUATRO DE MAIO,316 RIACHUELO RIO DE J",
+      "bairro": "RIACHUELO",
+      "cep": "20950090",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "500I676496.0040704",
+        "vencimento": "19/05/2026",
+        "valor": "295,24",
+        "total": "295,24",
+        "tc": "NOV"
+      }
+    ]
+  },
+  {
+    "nome": "MARIA LUZIA MELENTOVYTCH RIBEIRO DE CAST",
+    "cpf": "064.145.857-69",
+    "data": "19/05/2026",
+    "email": "",
+    "vencimento": "26/05/2026",
+    "historico": "NOME: MARIA LUZIA MELENTOVYTCH RIBEIRO DE CAST<BR>CPF: 064.145.857-69<BR>TÍTULO: 130I648887<BR>VALOR TOTAL ATUALIZADO: R$ 345,98<BR>DESCONTO: 100% JUROS E MULTA<BR>VALOR PROPOSTO:R$ 252,48 <BR>VENCIMENTO: 26/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21995142418<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5932843",
+    "endereco": {
+      "rua": "RUA JANGADEIROS,28 APTO 704 IPANEMA RIO DE JANEI",
+      "bairro": "IPANEMA",
+      "cep": "22420010",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "GIZELLE ANACLETO DE ARAUJO",
+    "cpf": "164.226.717-17",
+    "data": "19/05/2026",
+    "email": "",
+    "vencimento": "26/05/2026",
+    "historico": "NOME: GIZELLE ANACLETO DE ARAUJO<BR>CPF: 164.226.717-17<BR>TÍTULO: 431I111144 / 431I111155<BR>VALOR TOTAL ATUALIZADO: R$ 552,30<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 552,30 <BR>VENCIMENTO: 26/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 24998430172<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5979435",
+    "endereco": {
+      "rua": "RUA SEIS,90 VILA PEGAS (IPIABAS) BARRA DO PIRAÍ-R",
+      "bairro": "VILA PEGAS (IPIABAS)",
+      "cep": "27170850",
+      "cidade": "BARRA DO PIRAÃ",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ALESSANDRO THOMPSON CAVALCANTE",
+    "cpf": "198.349.387-21",
+    "data": "18/05/2026",
+    "email": "alessandrothompson8@gmail.com",
+    "vencimento": "25/05/2026",
+    "historico": "NOME: ALESSANDRO THOMPSON CAVALCANTE<BR>CPF: 198.349.387-21<BR>TÍTULO: 390I804983<BR>VALOR TOTAL ATUALIZADO: R$ 316,75<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 316,75<BR>VENCIMENTO: 25/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: alessandrothompson8@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330941",
+    "endereco": {
+      "rua": "TRAVESSA JOÃO BELO,3 CASA 4 FONSECA NITERÓI-RJ",
+      "bairro": "FONSECA",
+      "cep": "24130385",
+      "cidade": "NITERÃI",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "390I804983.0040756",
+        "vencimento": "25/05/2026",
+        "valor": "316,75",
+        "total": "316,75",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANTONILSON FERREIRA DA COSTA MACHADO",
+    "cpf": "904.963.707-82",
+    "data": "19/05/2026",
+    "email": "",
+    "vencimento": "26/05/2026",
+    "historico": "NOME: ANTONILSON FERREIRA DA COSTA MACHADO<BR>CPF: 904.963.707-82<BR>TÍTULO: 500I700460<BR>VALOR TOTAL ATUALIZADO: R$ 299,32<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 299,32 <BR>VENCIMENTO: 26/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21985532916<BR>OBS:",
+    "numero_cliente": "6223211",
+    "endereco": {
+      "rua": "AVENIDA VICENTE DE CARVALHO,1086 RUA G LOJA F/VILA",
+      "bairro": "VILA KOSMOS",
+      "cep": "21210024",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "LAUDEMIRO TEIXEIRA COSTA",
+    "cpf": "083.044.517-00",
+    "data": "19/05/2026",
+    "email": "Ltcosta39@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: LAUDEMIRO TEIXEIRA COSTA<BR>CPF/CNPJ: 083.044.517-00<BR>CRE/Contrato: 310<BR>Valor Total Atualizado: R$ 557,13<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 557,13<BR>Entrada de: R$ 200,01<BR>Quantidade de Parcelas: 2<BR>Valor das Parcelas: R$ 178,56<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 96768-3368<BR>E-mail: Ltcosta39@gmail.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5506329",
+    "endereco": {
+      "rua": "R PISTOIA 675 CS 02",
+      "bairro": "SANTA CRUZ",
+      "cep": "23590300",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/05/2026",
+        "valor": "200,01",
+        "total": "200,01",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/06/2026",
+        "valor": "178,56",
+        "total": "178,56",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/07/2026",
+        "valor": "178,56",
+        "total": "178,56",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "WASHINGTON DA SILVA SANTA CRUZ",
+    "cpf": "357.186.318-67",
+    "data": "18/05/2026",
+    "email": "tonmkt@hotmail.com",
+    "vencimento": "25/05/2026",
+    "historico": "Nome do Devedor: WASHINGTON DA SILVA SANTA CRUZ<BR>CPF/CNPJ: 357.186.318-67<BR>CRE/Contrato: 130I687280, 130I687281<BR>Valor Total Atualizado: R$ 682,56<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 684,07<BR>Entrada de: R$ 205,22<BR>Quantidade de Parcelas: 3<BR>Valor das Parcelas: R$ 159,62<BR>Data de Vencimento: 25/05/2026<BR>WhatsApp: 21972090471<BR>E-mail: tonmkt@hotmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6223179",
+    "endereco": {
+      "rua": "RUA BARÃO DA TORRE,81 AP 302 FD IPANEMA RIO DE JAN",
+      "bairro": "IPANEMA",
+      "cep": "22411001",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "130I687280",
+        "vencimento": "20/01/2026",
+        "valor": "323,75",
+        "total": "343,06",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "130I687281",
+        "vencimento": "20/02/2026",
+        "valor": "323,75",
+        "total": "339,72",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "PAULO HENRIQUE DA SILVA DE SOUZA",
+    "cpf": "143.087.727-88",
+    "data": "19/05/2026",
+    "email": "paulohenriqrj9@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: PAULO HENRIQUE DA SILVA DE SOUZA<BR>CPF/CNPJ: 143.087.727-88<BR>CRE/Contrato: 453I719146//453I719151//453I719152//453I719153//453I719154//453I719155//453I719156<BR>Valor Total Atualizado: R$ 1.770,50<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 773,17<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: .<BR>E-mail: paulohenriqrj9@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5935125",
+    "endereco": {
+      "rua": "ESTRADA DO CAFUNDA,621 RUA C CS 68 TANQUE RIO DE",
+      "bairro": "TANQUE",
+      "cep": "22730541",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANDRE LUIS MENDES DE ASSIS",
+    "cpf": "019.294.077-50",
+    "data": "19/05/2026",
+    "email": "andreluisengenheirocivil@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: ANDRE LUIS MENDES DE ASSIS<BR>CPF/CNPJ: 019.294.077-50<BR>CRE/Contrato: 370I482471<BR>Valor Total Atualizado: R$ 173,07<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 107,25<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 99365-3152<BR>E-mail: andreluisengenheirocivil@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5942075",
+    "endereco": {
+      "rua": "RUA MOURARIA,4 CASA 3 JARDIM AMERICA BELFORD ROX",
+      "bairro": "JARDIM AMERICA",
+      "cep": "26135760",
+      "cidade": "BELFORD ROXO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "370I482471.0040781",
+        "vencimento": "26/05/2026",
+        "valor": "107,25",
+        "total": "107,25",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANA PAULA BOARATO DA SILVA FRUCTUOSO",
+    "cpf": "122.741.887-69",
+    "data": "19/05/2026",
+    "email": "anapaullafructuoso@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: ANA PAULA BOARATO DA SILVA FRUCTUOSO<BR>CPF/CNPJ: 122.741.887-69<BR>CRE/Contrato: 453I805085<BR>Valor Total Atualizado: R$ 174,53<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 174,53<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 97192-8106<BR>E-mail: anapaullafructuoso@gmail.com<BR>Observações: Solicitação de boleto<BR> Transferencia de  para 901",
+    "numero_cliente": "6318861",
+    "endereco": {
+      "rua": "ESTRADA DO CAFUNDÁ,1757 AP TAQUARA RIO DE JANEIRO-",
+      "bairro": "TAQUARA",
+      "cep": "22725030",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "453I805085.0040766",
+        "vencimento": "26/05/2026",
+        "valor": "174,53",
+        "total": "174,53",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "VITOR HUGO GOMES DA SILVA",
+    "cpf": "129.945.357-00",
+    "data": "19/05/2026",
+    "email": "vhgomes522@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: VITOR HUGO GOMES DA SILVA<BR>CPF/CNPJ: 129.945.357-00<BR>CRE/Contrato: 190I258024<BR>Valor Total Atualizado: R$ 114,61<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 70,14<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21981232794<BR>E-mail: vhgomes522@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5933997",
+    "endereco": {
+      "rua": "RUA ALCIDES MAIA,185 CASA 201 (COMPLEMENTO) BENT",
+      "bairro": "BENTO RIBEIRO",
+      "cep": "21550560",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "190I258024.0040770",
+        "vencimento": "26/05/2026",
+        "valor": "70,14",
+        "total": "70,14",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "JORGE LUIZ SILVA DOS SANTOS",
+    "cpf": "143.449.627-96",
+    "data": "19/05/2026",
+    "email": "lala.sanntos@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: JORGE LUIZ SILVA DOS SANTOS<BR>CPF/CNPJ: 143.449.627-96<BR>CRE/Contrato: 451I571412<BR>Valor Total Atualizado: R$ 546,21<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 238,08<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21964253631<BR>E-mail: lala.sanntos@gmail.com/jorge.rebol@gmail.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5930306",
+    "endereco": {
+      "rua": "RUA SAO LUIZ,3 CS RAMOS RIO DE JANEIRO-RJ",
+      "bairro": "RAMOS",
+      "cep": "21030350",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "451I571412.0040765",
+        "vencimento": "26/05/2026",
+        "valor": "238,08",
+        "total": "238,08",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "EZEQUIEL VITOR DIAS DO NASCIMENTO",
+    "cpf": "185.294.937-61",
+    "data": "19/05/2026",
+    "email": "victordias070498@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: EZEQUIEL VITOR DIAS DO NASCIMENTO<BR>CPF/CNPJ: 185.294.937-61<BR>CRE/Contrato: 310I848936<BR>Valor Total Atualizado: R$ 1.030,36<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 380,75<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 96610-1552<BR>E-mail: victordias070498@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5937180",
+    "endereco": {
+      "rua": "RUA TREZE DE JUNHO 207",
+      "bairro": "TAPERO",
+      "cep": "23000831",
+      "cidade": "ITAGUAI",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I848936.0040777",
+        "vencimento": "26/05/2026",
+        "valor": "380,75",
+        "total": "380,75",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "NIKOLY COSTA ALVES",
+    "cpf": "193.073.207-48",
+    "data": "19/05/2026",
+    "email": "alvesnikoly17@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: NIKOLY COSTA ALVES<BR>CPF/CNPJ: 193.073.207-48<BR>CRE/Contrato: 417I222985<BR>Valor Total Atualizado: R$ 543,02<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 258,88<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 97351-4496<BR>E-mail: alvesnikoly17@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5932598",
+    "endereco": {
+      "rua": "RUA COMANDANTE BARCELAR,489 CASA CENTRO GUAPIMIR",
+      "bairro": "CENTRO",
+      "cep": "25946151",
+      "cidade": "GUAPIMIRIM",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "417I222985.0040769",
+        "vencimento": "26/05/2026",
+        "valor": "258,88",
+        "total": "258,88",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANDRESSA RODRIGUES FAISCA",
+    "cpf": "123.287.967-37",
+    "data": "18/05/2026",
+    "email": "andressa.rf1101@gmail.com",
+    "vencimento": "19/05/2026",
+    "historico": "Nome do Devedor: ANDRESSA RODRIGUES FAISCA<BR>CPF/CNPJ: 123.287.967-37<BR>CRE/Contrato: 330I382744,330I382745,330I382746<BR>Valor Total Atualizado: R$ 617,77<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 617,77<BR>Data de Vencimento: 19/05/2026<BR>WhatsApp: 22 99723-7864<BR>E-mail: andressa.rf1101@gmail.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6108309",
+    "endereco": {
+      "rua": "RUA EPITÁCIO PESSOA,144 CASA PARQUE LEOPOLDINA CAM",
+      "bairro": "PARQUE LEOPOLDINA",
+      "cep": "28053040",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I382744",
+        "vencimento": "10/01/2026",
+        "valor": "195,62",
+        "total": "207,94",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I382745",
+        "vencimento": "10/02/2026",
+        "valor": "195,62",
+        "total": "205,92",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I382746",
+        "vencimento": "10/03/2026",
+        "valor": "195,62",
+        "total": "204,09",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "MARIA LUZIA MELENTOVYTCH RIBEIRO DE CAST",
+    "cpf": "064.145.857-69",
+    "data": "19/05/2026",
+    "email": "",
+    "vencimento": "26/05/2026",
+    "historico": "NOME: MARIA LUZIA MELENTOVYTCH RIBEIRO DE CAST<BR>CPF: 064.145.857-69<BR>TÍTULO: 130I648887<BR>VALOR TOTAL ATUALIZADO: R$ 345,98<BR>DESCONTO: 100% JUROS E MULTA<BR>VALOR PROPOSTO:R$ 252,48 <BR>VENCIMENTO: 26/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21995142418<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5932843",
+    "endereco": {
+      "rua": "RUA JANGADEIROS,28 APTO 704 IPANEMA RIO DE JANEI",
+      "bairro": "IPANEMA",
+      "cep": "22420010",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "GIZELLE ANACLETO DE ARAUJO",
+    "cpf": "164.226.717-17",
+    "data": "19/05/2026",
+    "email": "",
+    "vencimento": "26/05/2026",
+    "historico": "NOME: GIZELLE ANACLETO DE ARAUJO<BR>CPF: 164.226.717-17<BR>TÍTULO: 431I111144 / 431I111155<BR>VALOR TOTAL ATUALIZADO: R$ 552,30<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 552,30 <BR>VENCIMENTO: 26/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 24998430172<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5979435",
+    "endereco": {
+      "rua": "RUA SEIS,90 VILA PEGAS (IPIABAS) BARRA DO PIRAÍ-R",
+      "bairro": "VILA PEGAS (IPIABAS)",
+      "cep": "27170850",
+      "cidade": "BARRA DO PIRAÃ",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ALESSANDRO THOMPSON CAVALCANTE",
+    "cpf": "198.349.387-21",
+    "data": "18/05/2026",
+    "email": "alessandrothompson8@gmail.com",
+    "vencimento": "25/05/2026",
+    "historico": "NOME: ALESSANDRO THOMPSON CAVALCANTE<BR>CPF: 198.349.387-21<BR>TÍTULO: 390I804983<BR>VALOR TOTAL ATUALIZADO: R$ 316,75<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 316,75<BR>VENCIMENTO: 25/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: alessandrothompson8@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330941",
+    "endereco": {
+      "rua": "TRAVESSA JOÃO BELO,3 CASA 4 FONSECA NITERÓI-RJ",
+      "bairro": "FONSECA",
+      "cep": "24130385",
+      "cidade": "NITERÃI",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "390I804983.0040756",
+        "vencimento": "25/05/2026",
+        "valor": "316,75",
+        "total": "316,75",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "MARIA LUZIA MELENTOVYTCH RIBEIRO DE CAST",
+    "cpf": "064.145.857-69",
+    "data": "19/05/2026",
+    "email": "",
+    "vencimento": "26/05/2026",
+    "historico": "NOME: MARIA LUZIA MELENTOVYTCH RIBEIRO DE CAST<BR>CPF: 064.145.857-69<BR>TÍTULO: 130I648887<BR>VALOR TOTAL ATUALIZADO: R$ 345,98<BR>DESCONTO: 100% JUROS E MULTA<BR>VALOR PROPOSTO:R$ 252,48 <BR>VENCIMENTO: 26/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21995142418<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5932843",
+    "endereco": {
+      "rua": "RUA JANGADEIROS,28 APTO 704 IPANEMA RIO DE JANEI",
+      "bairro": "IPANEMA",
+      "cep": "22420010",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "GIZELLE ANACLETO DE ARAUJO",
+    "cpf": "164.226.717-17",
+    "data": "19/05/2026",
+    "email": "",
+    "vencimento": "26/05/2026",
+    "historico": "NOME: GIZELLE ANACLETO DE ARAUJO<BR>CPF: 164.226.717-17<BR>TÍTULO: 431I111144 / 431I111155<BR>VALOR TOTAL ATUALIZADO: R$ 552,30<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 552,30 <BR>VENCIMENTO: 26/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 24998430172<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5979435",
+    "endereco": {
+      "rua": "RUA SEIS,90 VILA PEGAS (IPIABAS) BARRA DO PIRAÍ-R",
+      "bairro": "VILA PEGAS (IPIABAS)",
+      "cep": "27170850",
+      "cidade": "BARRA DO PIRAÃ",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ALESSANDRO THOMPSON CAVALCANTE",
+    "cpf": "198.349.387-21",
+    "data": "18/05/2026",
+    "email": "alessandrothompson8@gmail.com",
+    "vencimento": "25/05/2026",
+    "historico": "NOME: ALESSANDRO THOMPSON CAVALCANTE<BR>CPF: 198.349.387-21<BR>TÍTULO: 390I804983<BR>VALOR TOTAL ATUALIZADO: R$ 316,75<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 316,75<BR>VENCIMENTO: 25/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: alessandrothompson8@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6330941",
+    "endereco": {
+      "rua": "TRAVESSA JOÃO BELO,3 CASA 4 FONSECA NITERÓI-RJ",
+      "bairro": "FONSECA",
+      "cep": "24130385",
+      "cidade": "NITERÃI",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "390I804983.0040756",
+        "vencimento": "25/05/2026",
+        "valor": "316,75",
+        "total": "316,75",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANTONILSON FERREIRA DA COSTA MACHADO",
+    "cpf": "904.963.707-82",
+    "data": "19/05/2026",
+    "email": "",
+    "vencimento": "26/05/2026",
+    "historico": "NOME: ANTONILSON FERREIRA DA COSTA MACHADO<BR>CPF: 904.963.707-82<BR>TÍTULO: 500I700460<BR>VALOR TOTAL ATUALIZADO: R$ 299,32<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 299,32 <BR>VENCIMENTO: 26/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21985532916<BR>OBS:",
+    "numero_cliente": "6223211",
+    "endereco": {
+      "rua": "AVENIDA VICENTE DE CARVALHO,1086 RUA G LOJA F/VILA",
+      "bairro": "VILA KOSMOS",
+      "cep": "21210024",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "LAUDEMIRO TEIXEIRA COSTA",
+    "cpf": "083.044.517-00",
+    "data": "19/05/2026",
+    "email": "Ltcosta39@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: LAUDEMIRO TEIXEIRA COSTA<BR>CPF/CNPJ: 083.044.517-00<BR>CRE/Contrato: 310<BR>Valor Total Atualizado: R$ 557,13<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 557,13<BR>Entrada de: R$ 200,01<BR>Quantidade de Parcelas: 2<BR>Valor das Parcelas: R$ 178,56<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 96768-3368<BR>E-mail: Ltcosta39@gmail.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5506329",
+    "endereco": {
+      "rua": "R PISTOIA 675 CS 02",
+      "bairro": "SANTA CRUZ",
+      "cep": "23590300",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/05/2026",
+        "valor": "200,01",
+        "total": "200,01",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/06/2026",
+        "valor": "178,56",
+        "total": "178,56",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/07/2026",
+        "valor": "178,56",
+        "total": "178,56",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "WASHINGTON DA SILVA SANTA CRUZ",
+    "cpf": "357.186.318-67",
+    "data": "18/05/2026",
+    "email": "tonmkt@hotmail.com",
+    "vencimento": "25/05/2026",
+    "historico": "Nome do Devedor: WASHINGTON DA SILVA SANTA CRUZ<BR>CPF/CNPJ: 357.186.318-67<BR>CRE/Contrato: 130I687280, 130I687281<BR>Valor Total Atualizado: R$ 682,56<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 684,07<BR>Entrada de: R$ 205,22<BR>Quantidade de Parcelas: 3<BR>Valor das Parcelas: R$ 159,62<BR>Data de Vencimento: 25/05/2026<BR>WhatsApp: 21972090471<BR>E-mail: tonmkt@hotmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6223179",
+    "endereco": {
+      "rua": "RUA BARÃO DA TORRE,81 AP 302 FD IPANEMA RIO DE JAN",
+      "bairro": "IPANEMA",
+      "cep": "22411001",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "130I687280",
+        "vencimento": "20/01/2026",
+        "valor": "323,75",
+        "total": "343,06",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "130I687281",
+        "vencimento": "20/02/2026",
+        "valor": "323,75",
+        "total": "339,72",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "PAULO HENRIQUE DA SILVA DE SOUZA",
+    "cpf": "143.087.727-88",
+    "data": "19/05/2026",
+    "email": "paulohenriqrj9@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: PAULO HENRIQUE DA SILVA DE SOUZA<BR>CPF/CNPJ: 143.087.727-88<BR>CRE/Contrato: 453I719146//453I719151//453I719152//453I719153//453I719154//453I719155//453I719156<BR>Valor Total Atualizado: R$ 1.770,50<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 773,17<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: .<BR>E-mail: paulohenriqrj9@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5935125",
+    "endereco": {
+      "rua": "ESTRADA DO CAFUNDA,621 RUA C CS 68 TANQUE RIO DE",
+      "bairro": "TANQUE",
+      "cep": "22730541",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANDRE LUIS MENDES DE ASSIS",
+    "cpf": "019.294.077-50",
+    "data": "19/05/2026",
+    "email": "andreluisengenheirocivil@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: ANDRE LUIS MENDES DE ASSIS<BR>CPF/CNPJ: 019.294.077-50<BR>CRE/Contrato: 370I482471<BR>Valor Total Atualizado: R$ 173,07<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 107,25<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 99365-3152<BR>E-mail: andreluisengenheirocivil@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5942075",
+    "endereco": {
+      "rua": "RUA MOURARIA,4 CASA 3 JARDIM AMERICA BELFORD ROX",
+      "bairro": "JARDIM AMERICA",
+      "cep": "26135760",
+      "cidade": "BELFORD ROXO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "370I482471.0040781",
+        "vencimento": "26/05/2026",
+        "valor": "107,25",
+        "total": "107,25",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANA PAULA BOARATO DA SILVA FRUCTUOSO",
+    "cpf": "122.741.887-69",
+    "data": "19/05/2026",
+    "email": "anapaullafructuoso@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: ANA PAULA BOARATO DA SILVA FRUCTUOSO<BR>CPF/CNPJ: 122.741.887-69<BR>CRE/Contrato: 453I805085<BR>Valor Total Atualizado: R$ 174,53<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 174,53<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 97192-8106<BR>E-mail: anapaullafructuoso@gmail.com<BR>Observações: Solicitação de boleto<BR> Transferencia de  para 901",
+    "numero_cliente": "6318861",
+    "endereco": {
+      "rua": "ESTRADA DO CAFUNDÁ,1757 AP TAQUARA RIO DE JANEIRO-",
+      "bairro": "TAQUARA",
+      "cep": "22725030",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "453I805085.0040766",
+        "vencimento": "26/05/2026",
+        "valor": "174,53",
+        "total": "174,53",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "VITOR HUGO GOMES DA SILVA",
+    "cpf": "129.945.357-00",
+    "data": "19/05/2026",
+    "email": "vhgomes522@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: VITOR HUGO GOMES DA SILVA<BR>CPF/CNPJ: 129.945.357-00<BR>CRE/Contrato: 190I258024<BR>Valor Total Atualizado: R$ 114,61<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 70,14<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21981232794<BR>E-mail: vhgomes522@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5933997",
+    "endereco": {
+      "rua": "RUA ALCIDES MAIA,185 CASA 201 (COMPLEMENTO) BENT",
+      "bairro": "BENTO RIBEIRO",
+      "cep": "21550560",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "190I258024.0040770",
+        "vencimento": "26/05/2026",
+        "valor": "70,14",
+        "total": "70,14",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "JORGE LUIZ SILVA DOS SANTOS",
+    "cpf": "143.449.627-96",
+    "data": "19/05/2026",
+    "email": "lala.sanntos@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: JORGE LUIZ SILVA DOS SANTOS<BR>CPF/CNPJ: 143.449.627-96<BR>CRE/Contrato: 451I571412<BR>Valor Total Atualizado: R$ 546,21<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 238,08<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21964253631<BR>E-mail: lala.sanntos@gmail.com/jorge.rebol@gmail.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5930306",
+    "endereco": {
+      "rua": "RUA SAO LUIZ,3 CS RAMOS RIO DE JANEIRO-RJ",
+      "bairro": "RAMOS",
+      "cep": "21030350",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "451I571412.0040765",
+        "vencimento": "26/05/2026",
+        "valor": "238,08",
+        "total": "238,08",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "EZEQUIEL VITOR DIAS DO NASCIMENTO",
+    "cpf": "185.294.937-61",
+    "data": "19/05/2026",
+    "email": "victordias070498@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: EZEQUIEL VITOR DIAS DO NASCIMENTO<BR>CPF/CNPJ: 185.294.937-61<BR>CRE/Contrato: 310I848936<BR>Valor Total Atualizado: R$ 1.030,36<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 380,75<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 96610-1552<BR>E-mail: victordias070498@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5937180",
+    "endereco": {
+      "rua": "RUA TREZE DE JUNHO 207",
+      "bairro": "TAPERO",
+      "cep": "23000831",
+      "cidade": "ITAGUAI",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I848936.0040777",
+        "vencimento": "26/05/2026",
+        "valor": "380,75",
+        "total": "380,75",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "NIKOLY COSTA ALVES",
+    "cpf": "193.073.207-48",
+    "data": "19/05/2026",
+    "email": "alvesnikoly17@gmail.com",
+    "vencimento": "26/05/2026",
+    "historico": "Nome do Devedor: NIKOLY COSTA ALVES<BR>CPF/CNPJ: 193.073.207-48<BR>CRE/Contrato: 417I222985<BR>Valor Total Atualizado: R$ 543,02<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 258,88<BR>Data de Vencimento: 26/05/2026<BR>WhatsApp: 21 97351-4496<BR>E-mail: alvesnikoly17@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5932598",
+    "endereco": {
+      "rua": "RUA COMANDANTE BARCELAR,489 CASA CENTRO GUAPIMIR",
+      "bairro": "CENTRO",
+      "cep": "25946151",
+      "cidade": "GUAPIMIRIM",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "417I222985.0040769",
+        "vencimento": "26/05/2026",
+        "valor": "258,88",
+        "total": "258,88",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANDRESSA RODRIGUES FAISCA",
+    "cpf": "123.287.967-37",
+    "data": "18/05/2026",
+    "email": "andressa.rf1101@gmail.com",
+    "vencimento": "19/05/2026",
+    "historico": "Nome do Devedor: ANDRESSA RODRIGUES FAISCA<BR>CPF/CNPJ: 123.287.967-37<BR>CRE/Contrato: 330I382744,330I382745,330I382746<BR>Valor Total Atualizado: R$ 617,77<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 617,77<BR>Data de Vencimento: 19/05/2026<BR>WhatsApp: 22 99723-7864<BR>E-mail: andressa.rf1101@gmail.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6108309",
+    "endereco": {
+      "rua": "RUA EPITÁCIO PESSOA,144 CASA PARQUE LEOPOLDINA CAM",
+      "bairro": "PARQUE LEOPOLDINA",
+      "cep": "28053040",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I382744",
+        "vencimento": "10/01/2026",
+        "valor": "195,62",
+        "total": "207,94",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I382745",
+        "vencimento": "10/02/2026",
+        "valor": "195,62",
+        "total": "205,92",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I382746",
+        "vencimento": "10/03/2026",
+        "valor": "195,62",
+        "total": "204,09",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "ELTON GOMES",
+    "cpf": "017.426.097-08",
+    "data": "27/05/2026",
+    "email": "",
+    "vencimento": "03/06/2026",
+    "historico": "NOME: ELTON GOMES<BR>CPF: 017.426.097-08<BR>TÍTULO: 330I376072<BR>VALOR TOTAL ATUALIZADO: R$ 266,89<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 266,89<BR>VENCIMENTO: 03/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 22999479842<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6165618",
+    "endereco": {
+      "rua": "RUA SENADOR VIANA,169 CASA 4 PARQUE LEOPOLDINA CAM",
+      "bairro": "PARQUE LEOPOLDINA",
+      "cep": "28051155",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I376073",
+        "vencimento": "20/04/2026",
+        "valor": "255,40",
+        "total": "263,83",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "MARLON SILAS ARAUJO DE PAULA",
+    "cpf": "057.159.097-75",
+    "data": "28/05/2026",
+    "email": "",
+    "vencimento": "04/06/2026",
+    "historico": "NOME: MARLON SILAS ARAUJO DE PAULA<BR>CPF: 057.159.097-75<BR>TÍTULO: 451I630894 / 451I630895<BR>VALOR TOTAL ATUALIZADO: R$ 595,75<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 595,75<BR>VENCIMENTO: 04/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21964400535<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6165597",
+    "endereco": {
+      "rua": "RUA BARÃO DE ITAPAGIPE,445 BL 2 AP 1308 RIO COMPRI",
+      "bairro": "RIO COMPRIDO",
+      "cep": "20261005",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "ANDERSON DIAS RODRIGUES",
+    "cpf": "079.079.997-90",
+    "data": "27/05/2026",
+    "email": "",
+    "vencimento": "03/06/2026",
+    "historico": "NOME: ANDERSON DIAS RODRIGUES<BR>CPF: 079.079.997-90<BR>TÍTULO: 351I410958 / 351I410961<BR>VALOR TOTAL ATUALIZADO: R$ 778,01<BR>DESCONTO: 100% JUROS E MULTA<BR>VALOR PROPOSTO:R$ 496,50<BR>VENCIMENTO: 03/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21976564343<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5942790",
+    "endereco": {
+      "rua": "RUA EXPEDICIONARIO SEBASTIAO RIBEIRO,35 BLOCO 1-",
+      "bairro": "COLUBANDE",
+      "cep": "24451710",
+      "cidade": "SAO GONCALO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "MARTA FORTUNATO LESSA PIMENTEL",
+    "cpf": "094.628.397-43",
+    "data": "28/05/2026",
+    "email": "",
+    "vencimento": "04/06/2026",
+    "historico": "NOME: MARTA FORTUNATO LESSA PIMENTEL<BR>CPF: 094.628.397-43<BR>TÍTULO: 430I435498<BR>VALOR TOTAL ATUALIZADO: R$ 263,25<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 263,25<BR>VENCIMENTO: 04/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21 98870-6332<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6113148",
+    "endereco": {
+      "rua": "AVENIDA ROBERTO SILVEIRA,1000 RUA A CASA 1391 QUAT",
+      "bairro": "QUATIS",
+      "cep": "27410260",
+      "cidade": "QUATIS",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "THIAGO DE MESQUITA DIAS MOREIRA FRANCO",
+    "cpf": "095.782.137-94",
+    "data": "27/05/2026",
+    "email": "",
+    "vencimento": "03/06/2026",
+    "historico": "NOME: THIAGO DE MESQUITA DIAS MOREIRA FRANCO<BR>CPF: 095.782.137-94<BR>TÍTULO: 130I698793<BR>VALOR TOTAL ATUALIZADO: R$ 123,68<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 123,68<BR>VENCIMENTO: 03/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21966354889<BR>OBS:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6108343",
+    "endereco": {
+      "rua": "RUA REPÚBLICA DO PERU,72 COPACABANA RIO DE JANEIR",
+      "bairro": "COPACABANA",
+      "cep": "22021040",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "LUCIANO SALES FERREIRA DA SILVA",
+    "cpf": "101.822.007-01",
+    "data": "28/05/2026",
+    "email": "",
+    "vencimento": "04/06/2026",
+    "historico": "NOME: LUCIANO SALES FERREIRA DA SILVA<BR>CPF: 101.822.007-01<BR>TÍTULO: 310I1034019<BR>VALOR TOTAL ATUALIZADO: R$ 258,32<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 258,32<BR>VENCIMENTO: 04/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21990778546<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6334012",
+    "endereco": {
+      "rua": "RUA CARDEAL DAS LARANJEIRAS,13 QUADRA D LOTE 13 SA",
+      "bairro": "SANTÃSSIMO",
+      "cep": "23098495",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "EDUARDO LOBO TAVARES CRESPO",
+    "cpf": "122.930.937-35",
+    "data": "27/05/2026",
+    "email": "",
+    "vencimento": "03/06/2026",
+    "historico": "NOME: EDUARDO LOBO TAVARES CRESPO<BR>CPF: 122.930.937-35<BR>TÍTULO: 330I381511<BR>VALOR TOTAL ATUALIZADO: R$ 208,48<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 208,48<BR>VENCIMENTO: 03/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 22998068005<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6108251",
+    "endereco": {
+      "rua": "RUA TENENTE-CORONEL CARDOSO,872 CENTRO CAMPOS DOS",
+      "bairro": "CENTRO",
+      "cep": "28035042",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "GERMANO DINIS ZUA",
+    "cpf": "124.315.971-56",
+    "data": "29/05/2026",
+    "email": "",
+    "vencimento": "05/06/2026",
+    "historico": "NOME: GERMANO DINIS ZUA<BR>CPF: 124.315.971-56<BR>TÍTULO: 451I635811<BR>VALOR TOTAL ATUALIZADO: R$ 183,24<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 183,24<BR>VENCIMENTO: 05/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21976774181<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6223286",
+    "endereco": {
+      "rua": "RUA DEZENOVE DE OUTUBRO,16 AP 103 BONSUCESSO RIO D",
+      "bairro": "BONSUCESSO",
+      "cep": "21040110",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "SOFIA PEREIRA RIBEIRO",
+    "cpf": "185.359.547-08",
+    "data": "27/05/2026",
+    "email": "sofiapribeiro88@gmail.com",
+    "vencimento": "03/06/2026",
+    "historico": "NOME: SOFIA PEREIRA RIBEIRO<BR>CPF: 185.359.547-08<BR>TÍTULO: 430I439734<BR>VALOR TOTAL ATUALIZADO: R$ 334,18<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 334,18<BR>VENCIMENTO: 03/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: sofiapribeiro88@gmail.com<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6318945",
+    "endereco": {
+      "rua": "RUA ANTONIO FRANCISCO DE LIMA,90 JARDIM INDEPENDÊ",
+      "bairro": "JARDIM INDEPENDÃNCIA",
+      "cep": "27430420",
+      "cidade": "QUATIS",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "430I439735.0040900",
+        "vencimento": "03/06/2026",
+        "valor": "330,13",
+        "total": "330,13",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "430I439734.0040885",
+        "vencimento": "03/06/2026",
+        "valor": "334,18",
+        "total": "334,18",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "PAULO HENRIQUE FREITAS DA SILVA DE MENDO",
+    "cpf": "191.976.617-08",
+    "data": "27/05/2026",
+    "email": "",
+    "vencimento": "03/06/2026",
+    "historico": "NOME: PAULO HENRIQUE FREITAS DA SILVA DE MENDO<BR>CPF: 191.976.617-08<BR>TÍTULO: 451I642896<BR>VALOR TOTAL ATUALIZADO: R$ 210,42<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 210,42<BR>VENCIMENTO: 03/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21976903941<BR>OBS:<BR> Transferencia de  para 901",
+    "numero_cliente": "6320744",
+    "endereco": {
+      "rua": "RUA ARAPA,S/N RAMOS RIO DE JANEIRO-RJ",
+      "bairro": "RAMOS",
+      "cep": "21060540",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "RENATA DE OLIVEIRA MARQUES",
+    "cpf": "202.124.097-51",
+    "data": "29/05/2026",
+    "email": "",
+    "vencimento": "05/06/2026",
+    "historico": "NOME: RENATA DE OLIVEIRA MARQUES<BR>CPF: 202.124.097-51<BR>TÍTULO: 430I415671 / 430I415672 / 430I415673 / 430I415674<BR>VALOR TOTAL ATUALIZADO: R$ 1.524,74<BR>DESCONTO: SEM DESCONTO<BR>VALOR PROPOSTO:R$ 1.524,74<BR>VENCIMENTO: 05/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 24999130260<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6058503",
+    "endereco": {
+      "rua": "AVENIDA D,662 JARDIM ALIANÇA II RESENDE-RJ",
+      "bairro": "JARDIM ALIANÃA II",
+      "cep": "27525825",
+      "cidade": "RESENDE",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "PRISCILA MILONE RIBAS",
+    "cpf": "114.864.167-05",
+    "data": "28/05/2026",
+    "email": "PRIMILONE@GMAIL.COM",
+    "vencimento": "04/06/2026",
+    "historico": "NOME: PRISCILA MILONE RIBAS<BR>CPF: 114.864.167-05<BR>TÍTULO: 390I796220, 390I796222 e 390I796223<BR>VALOR TOTAL ATUALIZADO: R$ 478,01<BR>DESCONTO: 0% PRINCIPAL 0% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 500,06<BR>VENCIMENTO: 04/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21 97517-2948 / PRIMILONE@GMAIL.COM<BR>OBS: NENHUMA<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6223284",
+    "endereco": {
+      "rua": "AVENIDA JERÔNIMO AFONSO,354 CARAMUJO NITERÓI-RJ",
+      "bairro": "CARAMUJO",
+      "cep": "24140316",
+      "cidade": "NITERÃI",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "TAINARA DE SOUZA GESTEIRA",
+    "cpf": "153.002.757-86",
+    "data": "29/05/2026",
+    "email": "tainaragesteira@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: TAINARA DE SOUZA GESTEIRA<BR>CPF/CNPJ: 153.002.757-86<BR>CRE/Contrato: 330I286298<BR>Valor Total Atualizado: R$ 1.350,00<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 51.723,00<BR>Entrada de: R$ 260,00<BR>Quantidade de Parcelas: 1<BR>Valor das Parcelas: R$ 257,23<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 22 99709-3930<BR>E-mail: tainaragesteira@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5945793",
+    "endereco": {
+      "rua": "RUA CONSELHEIRO THOMAS COELHO,105 PARQUE LEOPOL",
+      "bairro": "PARQUE LEOPOLDINA",
+      "cep": "28035216",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I286298.0040946",
+        "vencimento": "05/06/2026",
+        "valor": "260,00",
+        "total": "260,00",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I286298.0040946",
+        "vencimento": "05/07/2026",
+        "valor": "257,23",
+        "total": "257,23",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "TAINARA DE SOUZA GESTEIRA",
+    "cpf": "153.002.757-86",
+    "data": "29/05/2026",
+    "email": "tainaragesteira@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: TAINARA DE SOUZA GESTEIRA<BR>CPF/CNPJ: 153.002.757-86<BR>CRE/Contrato: 330I286298<BR>Valor Total Atualizado: R$ 1.350,00<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 517,23<BR>Entrada de: R$ 260,00<BR>Quantidade de Parcelas: 1<BR>Valor das Parcelas: R$ 257,23<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 22 99709-3930<BR>E-mail: tainaragesteira@gmail.com<BR>Observações:",
+    "numero_cliente": "5945793",
+    "endereco": {
+      "rua": "RUA CONSELHEIRO THOMAS COELHO,105 PARQUE LEOPOL",
+      "bairro": "PARQUE LEOPOLDINA",
+      "cep": "28035216",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I286298.0040946",
+        "vencimento": "05/06/2026",
+        "valor": "260,00",
+        "total": "260,00",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I286298.0040946",
+        "vencimento": "05/07/2026",
+        "valor": "257,23",
+        "total": "257,23",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "JOAO VICTOR DE MACENA NEVES",
+    "cpf": "198.576.517-98",
+    "data": "28/05/2026",
+    "email": "joaovictormacena01@gmail.com",
+    "vencimento": "29/05/2026",
+    "historico": "Nome do Devedor: JOAO VICTOR DE MACENA NEVES<BR>CPF/CNPJ: 198.576.517-98<BR>CRE/Contrato: 381I288381<BR>Valor Total Atualizado: R$ 915,67<BR>Desconto Principal: 100,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 549,40<BR>Data de Vencimento: 29/05/2026<BR>WhatsApp: 21 98056-1922<BR>E-mail: joaovictormacena01@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5941690",
+    "endereco": {
+      "rua": "RUA SERGIO LUIZ BATISTA,107 CASA COMENDADOR SOAR",
+      "bairro": "COMENDADOR SOARES",
+      "cep": "26031590",
+      "cidade": "NOVA IGUACU",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "381I288381.0040909",
+        "vencimento": "29/05/2026",
+        "valor": "549,40",
+        "total": "549,40",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "FRANCIELY DA SILVA SOUZA",
+    "cpf": "171.085.017-59",
+    "data": "29/05/2026",
+    "email": "franciely_souza10@hotmail.com.br",
+    "vencimento": "05/06/2026",
+    "historico": "SENAC RJ - PARCELADO (ACD – ACORDO PARCELADO)<BR>NOME: FRANCIELY DA SILVA SOUZA<BR>CPF: 171.085.017-59<BR>TÍTULO: 430I437253, 430I437254, 430I437255, 430I437256<BR>VALOR TOTAL ATUALIZADO: R$ 500,37<BR>DESCONTO: 0% PRINCIPAL 0% JUROS 0% MULTA  <BR>VALOR PROPOSTO: R$ 500,37<BR>PARCELAMENTO: ENTRADA DE R$ 200,00 (DÉBITO/BOLETO) + 2X R$ 150,19 (BOLETO/CRÉDITO)<BR>VENCIMENTO: 05/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: franciely_souza10@hotmail.com.br<BR>OBS: NENHUMA<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6155439",
+    "endereco": {
+      "rua": "AVENIDA LAURO MENDES BERNARDES,1016 JARDIM ITATIA",
+      "bairro": "JARDIM ITATIAIA",
+      "cep": "27580000",
+      "cidade": "ITATIAIA",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "430I437253",
+        "vencimento": "10/11/2025",
+        "valor": "116,50",
+        "total": "126,60",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "430I437254",
+        "vencimento": "10/12/2025",
+        "valor": "116,50",
+        "total": "125,43",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "430I437255",
+        "vencimento": "10/01/2026",
+        "valor": "116,50",
+        "total": "124,23",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "430I437256",
+        "vencimento": "10/02/2026",
+        "valor": "116,50",
+        "total": "123,02",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "BRUNA LUISA LIMA FERREIRA",
+    "cpf": "186.639.437-17",
+    "data": "27/05/2026",
+    "email": "luisabrunet31@hotmail.com",
+    "vencimento": "29/05/2026",
+    "historico": "NOME: BRUNA LUISA LIMA FERREIRA<BR>CPF: 186.639.437-17<BR>TÍTULO: 370I482161, 370I484036<BR>VALOR TOTAL ATUALIZADO: R$ 512,38<BR>DESCONTO: 100% PRINCIPAL 0% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 385,58<BR>VENCIMENTO: 29/05/2026<BR>ENVIAR PELO WHATS/E-MAIL:luisabrunet31@hotmail.com<BR>OBS: NENHUM<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5942496",
+    "endereco": {
+      "rua": "RUA QUATORZE DE JULHO,636 CASA A VILA SAO LUIS D",
+      "bairro": "VILA SAO LUIS",
+      "cep": "25065062",
+      "cidade": "DUQUE DE CAXIAS",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "370I482161",
+        "vencimento": "20/06/2021",
+        "valor": "158,50",
+        "total": "256,98",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "370I484036",
+        "vencimento": "20/07/2021",
+        "valor": "158,50",
+        "total": "255,40",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "CARLOS ALBERTO DE ALMEIDA",
+    "cpf": "887.294.947-53",
+    "data": "28/05/2026",
+    "email": "mwmtur@gmail.com",
+    "vencimento": "02/06/2026",
+    "historico": "NOME: CARLOS ALBERTO DE ALMEIDA<BR>CPF: 887.294.947-53<BR>TÍTULO: 415I941475<BR>VALOR TOTAL ATUALIZADO: R$ 190,19<BR>DESCONTO: 0% PRINCIPAL 80% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 170,72<BR>VENCIMENTO: 02/06/2026<BR>ENVIAR PELO WHATS/E-MAIL:  / mwmtur@gmail.com<BR>OBS: nenhum<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5949516",
+    "endereco": {
+      "rua": "RUA JORGE PAULO DE SOUZA MAIA,7 CONSELHEIRO PAU",
+      "bairro": "CONSELHEIRO PAULINO",
+      "cep": "28635540",
+      "cidade": "NOVA FRIBURGO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "415I941475.0040932",
+        "vencimento": "05/06/2026",
+        "valor": "174,85",
+        "total": "174,85",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "LUZIANE DA SILVA GONÇALO",
+    "cpf": "203.944.427-09",
+    "data": "29/05/2026",
+    "email": "goncaloluzine@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: LUZIANE DA SILVA GONÃALO<BR>CPF/CNPJ: 203.944.427-09<BR>CRE/Contrato: 330<BR>Valor Total Atualizado: R$ 121,82<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 121,82<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 22 99894-3028<BR>E-mail: goncaloluzine@gmail.com<BR>Observações:<BR> Transferencia de  para 901",
+    "numero_cliente": "6318937",
+    "endereco": {
+      "rua": "PONTA GROSSA DOS FIDALGOS,245 TOCOS CAMPOS DOS GO",
+      "bairro": "TOCOS",
+      "cep": "28148000",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I389875.0040941",
+        "vencimento": "05/06/2026",
+        "valor": "121,82",
+        "total": "121,82",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "EDUARDA FERREIRA DE CARVALHO",
+    "cpf": "063.350.427-03",
+    "data": "29/05/2026",
+    "email": "Edhelenafc19@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: EDUARDA FERREIRA DE CARVALHO<BR>CPF/CNPJ: 063.350.427-03<BR>CRE/Contrato: 392I224612.0039892 e \t392I224612.0039892<BR>Valor Total Atualizado: R$ 741,10<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 741,10<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 22998212791<BR>E-mail: Edhelenafc19@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5938702",
+    "endereco": {
+      "rua": "RUA MILTON PECANHA,20 JARDIM ESPERANCA CABO FRI",
+      "bairro": "JARDIM ESPERANCA",
+      "cep": "28920272",
+      "cidade": "CABO FRIO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "392I224612.0039892",
+        "vencimento": "26/04/2026",
+        "valor": "360,34",
+        "total": "371,51",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "392I224612.0039892",
+        "vencimento": "26/05/2026",
+        "valor": "360,34",
+        "total": "367,91",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "LUCIANA APARECIDA DE OLIVEIRA",
+    "cpf": "084.701.067-83",
+    "data": "29/05/2026",
+    "email": "lucianaaparecidaoloveira@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: LUCIANA APARECIDA DE OLIVEIRA<BR>CPF/CNPJ: 084.701.067-83<BR>CRE/Contrato: 417I234993.0028873, \t417I234993.0028873, 417I234993.0028873, 417I234993.0028873 e 417I234993.0028873<BR>Valor Total Atualizado: R$ 125,23<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 125,23<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 24993321030<BR>E-mail: lucianaaparecidaoloveira@gmail.com<BR>Observações:",
+    "numero_cliente": "6017624",
+    "endereco": {
+      "rua": "RUA FRANCISCO,393 JAGUARA SÃO JOSÉ DO VALE DO RIO",
+      "bairro": "JAGUARA",
+      "cep": "25978000",
+      "cidade": "SÃO JOSÃ DO VALE DO RIO PRETO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "417I234993.0028873",
+        "vencimento": "15/11/2025",
+        "valor": "23,47",
+        "total": "25,47",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "417I234993.0028873",
+        "vencimento": "15/12/2025",
+        "valor": "23,47",
+        "total": "25,23",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "417I234993.0028873",
+        "vencimento": "15/01/2026",
+        "valor": "23,47",
+        "total": "24,99",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "417I234993.0028873",
+        "vencimento": "15/02/2026",
+        "valor": "23,47",
+        "total": "24,75",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "417I234993.0028873",
+        "vencimento": "15/03/2026",
+        "valor": "23,47",
+        "total": "24,53",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "ADRIANA RODRIGUES MONTEIRO",
+    "cpf": "094.994.447-50",
+    "data": "28/05/2026",
+    "email": "Daihoneys@gmail.com",
+    "vencimento": "04/06/2026",
+    "historico": "Nome do Devedor: ADRIANA RODRIGUES MONTEIRO<BR>CPF/CNPJ: 094.994.447-50<BR>CRE/Contrato: 181I437077, 181I437078<BR>Valor Total Atualizado: R$ 1.123,52<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 1.123,52<BR>Data de Vencimento: 04/06/2026<BR>WhatsApp: 21983960888<BR>E-mail: Daihoneys@gmail.com<BR>Observações:<BR> Transferencia de  para 901",
+    "numero_cliente": "6086348",
+    "endereco": {
+      "rua": "ESTRADA DO CAFUNDÁ,1757 B05 805 TAQUARA RIO DE JAN",
+      "bairro": "TAQUARA",
+      "cep": "22725030",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "181I437077",
+        "vencimento": "10/02/2026",
+        "valor": "533,31",
+        "total": "563,18",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "181I437078",
+        "vencimento": "10/03/2026",
+        "valor": "533,31",
+        "total": "558,20",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "FLAVIO CARVALHO DE OLIVEIRA",
+    "cpf": "109.256.647-31",
+    "data": "29/05/2026",
+    "email": "fccarvalho86@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: FLAVIO CARVALHO DE OLIVEIRA<BR>CPF/CNPJ: 109.256.647-31<BR>CRE/Contrato: 453I797862<BR>Valor Total Atualizado: R$ 152,49<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 152,49<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 21969626015<BR>E-mail: fccarvalho86@gmail.com<BR>Observações:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6198057",
+    "endereco": {
+      "rua": "RUA JOSÉ VIEIRA FILHO,20 CASA FUNDOS IRAJÁ RIO DE",
+      "bairro": "IRAJÃ",
+      "cep": "21235560",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "453I797862",
+        "vencimento": "20/01/2026",
+        "valor": "143,14",
+        "total": "152,16",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "DANIELE REGINA DA SILVA NASCIMENTO",
+    "cpf": "129.526.437-41",
+    "data": "29/05/2026",
+    "email": "Danirsn@yahoo.com.br",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: DANIELE REGINA DA SILVA NASCIMENTO<BR>CPF/CNPJ: 129.526.437-41<BR>CRE/Contrato: 310I1025525, 310I1025527, 310I1025528, 310I1025529, 310I1025530 e 310I1035986<BR>Valor Total Atualizado: R$ 2.561,03<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 2.561,03<BR>Entrada de: R$ 768,31<BR>Quantidade de Parcelas: 7<BR>Valor das Parcelas: R$ 256,10<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 21976806246<BR>E-mail: Danirsn@yahoo.com.br<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6076415",
+    "endereco": {
+      "rua": "RUA JOSé PORFíRIO DE SOUZA",
+      "bairro": "SN LOTE 9 QB",
+      "cep": "",
+      "cidade": "",
+      "estado": ""
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1025525",
+        "vencimento": "10/11/2025",
+        "valor": "308,63",
+        "total": "335,38",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1025527",
+        "vencimento": "10/01/2026",
+        "valor": "308,63",
+        "total": "329,10",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1025528",
+        "vencimento": "10/02/2026",
+        "valor": "308,63",
+        "total": "325,91",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1025529",
+        "vencimento": "10/03/2026",
+        "valor": "308,63",
+        "total": "323,03",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1025530",
+        "vencimento": "10/04/2026",
+        "valor": "308,63",
+        "total": "319,84",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1035986",
+        "vencimento": "10/11/2025",
+        "valor": "848,64",
+        "total": "922,19",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "PEDRO ENRICCO CRUZ RIBEIRO",
+    "cpf": "132.159.757-69",
+    "data": "29/05/2026",
+    "email": "",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: PEDRO ENRICCO CRUZ RIBEIRO<BR>CPF/CNPJ: 132.159.757-69<BR>CRE/Contrato: 310I1041788.0039918<BR>Valor Total Atualizado: R$ 69,80<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 69,95<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 21964163402<BR>E-mail: Oliviacvilela @gmail.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6197991",
+    "endereco": {
+      "rua": "ESTRADA DO MENDANHA 4240 RUA C LOTE 04 Q",
+      "bairro": "CAMPO GRANDE",
+      "cep": "23092002",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1041788.0039918",
+        "vencimento": "27/03/2026",
+        "valor": "67,05",
+        "total": "69,80",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "MAURICIO SENA DE OLIVEIRA",
+    "cpf": "150.655.167-07",
+    "data": "28/05/2026",
+    "email": "Mauricio.sena3@iCloud.com",
+    "vencimento": "04/06/2026",
+    "historico": "Nome do Devedor: MAURICIO SENA DE OLIVEIRA<BR>CPF/CNPJ: 150.655.167-07<BR>CRE/Contrato: 345I232618, \t345I232619 e \t345I232620<BR>Valor Total Atualizado: R$ 718,92<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 100,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 599,00<BR>Data de Vencimento: 04/06/2026<BR>WhatsApp: 22996177441<BR>E-mail: Mauricio.sena3@iCloud.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5944283",
+    "endereco": {
+      "rua": "RUA TENENTE JOSE DA SILVA,92 CASA CEAHB ITAPERUN",
+      "bairro": "CEAHB",
+      "cep": "28300000",
+      "cidade": "ITAPERUNA",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "345I232618",
+        "vencimento": "10/11/2024",
+        "valor": "199,67",
+        "total": "241,26",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "345I232619",
+        "vencimento": "10/12/2024",
+        "valor": "199,67",
+        "total": "239,27",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "345I232620",
+        "vencimento": "10/01/2025",
+        "valor": "199,66",
+        "total": "237,19",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "FRANCIELY DA SILVA SOUZA",
+    "cpf": "171.085.017-59",
+    "data": "29/05/2026",
+    "email": "franciely_souza10@hotmail.com.br",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: FRANCIELY DA SILVA SOUZA<BR>CPF/CNPJ: 171.085.017-59<BR>CRE/Contrato: 430I437253, 430I437254, 430I437255 e 430I437256<BR>Valor Total Atualizado: R$ 499,28<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 500,37<BR>Entrada de: R$ 150,11<BR>Quantidade de Parcelas: 3<BR>Valor das Parcelas: R$ 116,75<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 24992248911<BR>E-mail: franciely_souza10@hotmail.com.br<BR>Observações:",
+    "numero_cliente": "6155439",
+    "endereco": {
+      "rua": "AVENIDA LAURO MENDES BERNARDES,1016 JARDIM ITATIA",
+      "bairro": "JARDIM ITATIAIA",
+      "cep": "27580000",
+      "cidade": "ITATIAIA",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "430I437253",
+        "vencimento": "10/11/2025",
+        "valor": "116,50",
+        "total": "126,60",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "430I437254",
+        "vencimento": "10/12/2025",
+        "valor": "116,50",
+        "total": "125,43",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "430I437255",
+        "vencimento": "10/01/2026",
+        "valor": "116,50",
+        "total": "124,23",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "430I437256",
+        "vencimento": "10/02/2026",
+        "valor": "116,50",
+        "total": "123,02",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "NEILA CATARINA DA SILVA SARAIVA",
+    "cpf": "779.639.890-53",
+    "data": "27/05/2026",
+    "email": "saraivaneila540@gmail.com",
+    "vencimento": "03/06/2026",
+    "historico": "Nome do Devedor: NEILA CATARINA DA SILVA SARAIVA<BR>CPF/CNPJ: 779.639.890-53<BR>CRE/Contrato: 430I433780<BR>Valor Total Atualizado: R$ 137,32<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 0,00%<BR>Desconto Multa: 0,00%<BR>Valor Proposto: R$ 137,61<BR>Data de Vencimento: 03/06/2026<BR>WhatsApp: 24992821196<BR>E-mail: saraivaneila540@gmail.com<BR>Observações:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "6095395",
+    "endereco": {
+      "rua": "RUA JÚPITER,429 JARDIM DO SOL RESENDE-RJ",
+      "bairro": "JARDIM DO SOL",
+      "cep": "27540430",
+      "cidade": "RESENDE",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "430I433780.0040901",
+        "vencimento": "03/06/2026",
+        "valor": "137,61",
+        "total": "137,61",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "CARLOS ALBERTO DE ALMEIDA",
+    "cpf": "887.294.947-53",
+    "data": "29/05/2026",
+    "email": "mwmtur@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "Nome do Devedor: CARLOS ALBERTO DE ALMEIDA<BR>CPF/CNPJ: 887.294.947-53<BR>CRE/Contrato: 415I941475<BR>Valor Total Atualizado: R$ 190,35<BR>Desconto Principal: 0,00%<BR>Desconto Juros: 50,00%<BR>Desconto Multa: 100,00%<BR>Valor Proposto: R$ 174,85<BR>Data de Vencimento: 05/06/2026<BR>WhatsApp: 22 99912-0051<BR>E-mail: mwmtur@gmail.com<BR>Observações:",
+    "numero_cliente": "5949516",
+    "endereco": {
+      "rua": "RUA JORGE PAULO DE SOUZA MAIA,7 CONSELHEIRO PAU",
+      "bairro": "CONSELHEIRO PAULINO",
+      "cep": "28635540",
+      "cidade": "NOVA FRIBURGO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "415I941475.0040932",
+        "vencimento": "05/06/2026",
+        "valor": "174,85",
+        "total": "174,85",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "BIANCA DOMINGUES DIAS",
+    "cpf": "027.145.932-83",
+    "data": "29/05/2026",
+    "email": "diasdombia@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "NOME: BIANCA DOMINGUES DIAS<BR>CPF: 027.145.932-83<BR>TÍTULO: 330I367050<BR>VALOR TOTAL ATUALIZADO: R$ 2.644,01<BR>DESCONTO: 100% PRINCIPAL 100% JUROS 100% MULTA  <BR>VALOR PROPOSTO:R$ 1.310,36<BR>VENCIMENTO: 05/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 9298499645 / diasdombia@gmail.com<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5944984",
+    "endereco": {
+      "rua": "AVENIDA DEPUTADO BARTOLOMEU LIZANDRO,1282 PARQU",
+      "bairro": "PARQUE VERA CRUZ",
+      "cep": "28060210",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I367050",
+        "vencimento": "10/11/2024",
+        "valor": "2.183,93",
+        "total": "2.638,92",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "BIANCA DOMINGUES DIAS",
+    "cpf": "027.145.932-83",
+    "data": "29/05/2026",
+    "email": "diasdombia@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "NOME: BIANCA DOMINGUES DIAS<BR>CPF: 027.145.932-83<BR>TÍTULO: 330I367050<BR>VALOR TOTAL ATUALIZADO: R$ 2.644,01<BR>DESCONTO: 100% PRINCIPAL 100% JUROS 100% MULTA  <BR>VALOR PROPOSTO: R$ 1.310,36<BR>PARCELAMENTO: ENTRADA DE R$ 500 (DÉBITO/BOLETO) + 3X 270,12 (BOLETO/CRÉDITO)<BR>VENCIMENTO: 05/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 9298499645 / diasdombia@gmail.com<BR>OBS:",
+    "numero_cliente": "5944984",
+    "endereco": {
+      "rua": "AVENIDA DEPUTADO BARTOLOMEU LIZANDRO,1282 PARQU",
+      "bairro": "PARQUE VERA CRUZ",
+      "cep": "28060210",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I367050",
+        "vencimento": "10/11/2024",
+        "valor": "2.183,93",
+        "total": "2.638,92",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "ELISANGELA APARECIDA SANTIAGO",
+    "cpf": "036.239.147-54",
+    "data": "27/05/2026",
+    "email": "santiagoelisa725@gmail.com",
+    "vencimento": "28/05/2026",
+    "historico": "NOME: ELISANGELA APARECIDA SANTIAGO<BR>CPF: 036.239.147-54<BR>TÍTULO: 410I316239,410I316242<BR>VALOR TOTAL ATUALIZADO: R$ 709,05<BR>DESCONTO: 0% PRINCIPAL 0% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 709,05<BR>VENCIMENTO: 28/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 24 99258-9064 / santiagoelisa725@gmail.com<BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "6165516",
+    "endereco": {
+      "rua": "LADEIRA FELIPINA TORRES,491 F CASA 02 BINGEN PETRÓ",
+      "bairro": "BINGEN",
+      "cep": "25660312",
+      "cidade": "PETRÃPOLIS",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "410I316239",
+        "vencimento": "20/12/2025",
+        "valor": "335,20",
+        "total": "359,78",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "410I316242",
+        "vencimento": "20/03/2026",
+        "valor": "335,20",
+        "total": "349,72",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "410I316243",
+        "vencimento": "20/04/2026",
+        "valor": "335,20",
+        "total": "346,26",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "THAINA DA SILVA DOS SANTOS",
+    "cpf": "202.031.577-70",
+    "data": "29/05/2026",
+    "email": "",
+    "vencimento": "30/05/2026",
+    "historico": "NOME: THAINA DA SILVA DOS SANTOS<BR>CPF: 202.031.577-70<BR>TÍTULO: 410I293938,410I293939,410I293940,410I293941,410I293942,410I293943<BR>VALOR TOTAL ATUALIZADO: R$ 2.460,29<BR>DESCONTO: 100% PRINCIPAL 100% JUROS 100% MULTA  <BR>VALOR PROPOSTO: R$ 1.036,80<BR>PARCELAMENTO: ENTRADA DE R$ 450,00 (DÉBITO/BOLETO) + 4X R$ 146,70 (BOLETO/CRÉDITO)<BR>VENCIMENTO: 30/05/2026<BR>ENVIAR PELO WHATS/E-MAIL: 15 98826-6154 / <BR>OBS:<BR> Transferencia de 967 para 901",
+    "numero_cliente": "5938358",
+    "endereco": {
+      "rua": "RUA RIO DA CIDADE,135 ARARAS PETROPOLIS-RJ",
+      "bairro": "ARARAS",
+      "cep": "25725580",
+      "cidade": "PETROPOLIS",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "410I293943.0040938",
+        "vencimento": "01/06/2026",
+        "valor": "450,00",
+        "total": "450,00",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "410I293943.0040938",
+        "vencimento": "02/07/2026",
+        "valor": "146,70",
+        "total": "146,70",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "410I293943.0040938",
+        "vencimento": "02/08/2026",
+        "valor": "146,70",
+        "total": "146,70",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "410I293943.0040938",
+        "vencimento": "02/09/2026",
+        "valor": "146,70",
+        "total": "146,70",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "410I293943.0040938",
+        "vencimento": "02/10/2026",
+        "valor": "146,70",
+        "total": "146,70",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "LUCIMAR RODRIGUES DA SILVA",
+    "cpf": "024.092.537-84",
+    "data": "28/05/2026",
+    "email": "lucimarlara74@gmail.com",
+    "vencimento": "01/06/2026",
+    "historico": "NOME: LUCIMAR RODRIGUES DA SILVA<BR>CPF: 024.092.537-84<BR>TÍTULO: 160I531719<BR>VALOR TOTAL ATUALIZADO: R$ 164,59<BR>DESCONTO: 0% PRINCIPAL 0% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 164,59<BR>VENCIMENTO: 01/06/2026<BR>ENVIAR PELO WHATS/E-MAIL:  / lucimarlara74@gmail.com<BR>OBS: enviar o quanto antes, que pagar logo<BR> Transferencia de  para 901",
+    "numero_cliente": "5632114",
+    "endereco": {
+      "rua": "RUA NEWTON PRADO 00049",
+      "bairro": "SAO CRISTOVAO",
+      "cep": "00000000",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "160I531719.0040912",
+        "vencimento": "01/06/2026",
+        "valor": "164,75",
+        "total": "164,75",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "DAYANNE LIMA DE SOUZA",
+    "cpf": "135.769.957-30",
+    "data": "29/05/2026",
+    "email": "dayannlima@outlook.com.br",
+    "vencimento": "05/06/2026",
+    "historico": "NOME: DAYANNE LIMA DE SOUZA<BR>CPF: 135.769.957-30<BR>TÍTULO: 500I667035 - 500I667036<BR>VALOR TOTAL ATUALIZADO: R$ 469,89<BR>DESCONTO: 50% PRINCIPAL 100% JUROS 0% MULTA  <BR>VALOR PROPOSTO:R$ 300,12<BR>VENCIMENTO: 05/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 21984043890 / dayannlima@outlook.com.br<BR>OBS:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5929254",
+    "endereco": {
+      "rua": "ESTRADA DO GALEAO 1583 201",
+      "bairro": "JARDIM GUANABARA",
+      "cep": "21931385",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "novacao": [],
+    "outros_tc": [
+      {
+        "credor": "SENACR",
+        "titulo": "500I667035",
+        "vencimento": "20/03/2024",
+        "valor": "183,00",
+        "total": "235,46",
+        "tc": "CONT"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "500I667036",
+        "vencimento": "20/04/2024",
+        "valor": "183,00",
+        "total": "233,57",
+        "tc": "CONT"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "nome": "GABRIEL SOUZA BRUM",
+    "cpf": "172.391.777-00",
+    "data": "28/05/2026",
+    "email": "gabrielbruum68@gmail.com",
+    "vencimento": "05/06/2026",
+    "historico": "NOME: GABRIEL SOUZA BRUM<BR>CPF: 172.391.777-00<BR>TÍTULO: 330I276516 - 330I351020 - 330I351021 - 330I351022 - 330I351023 - 330I351024 - 330I351025 - 330I351026 - 330I351027 - 330I351028 - 330I351029 - 330I351030<BR>VALOR TOTAL ATUALIZADO: R$ 2.242,52<BR>DESCONTO: 100% PRINCIPAL 100% JUROS 100% MULTA  <BR>VALOR PROPOSTO: R$ 2.242,52<BR>PARCELAMENTO: ENTRADA DE R$ 1.327,14 (DÉBITO/BOLETO) + 5X R$ 183,08 (BOLETO/CRÉDITO)<BR>VENCIMENTO: 05/06/2026<BR>ENVIAR PELO WHATS/E-MAIL: 22 99945-7397 / gabrielbruum68@gmail.com<BR>OBS:<BR> Transferencia de 939 para 901",
+    "numero_cliente": "5946013",
+    "endereco": {
+      "rua": "RUA CINCO,22 CASA PARQUE ESPLANADA CAMPOS DOS GO",
+      "bairro": "PARQUE ESPLANADA",
+      "cep": "28055065",
+      "cidade": "CAMPOS DOS GOYTACAZES",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "330I351030.0040910",
+        "vencimento": "05/06/2026",
+        "valor": "1.327,14",
+        "total": "1.327,14",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I351030.0040910",
+        "vencimento": "05/07/2026",
+        "valor": "183,08",
+        "total": "183,08",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I351030.0040910",
+        "vencimento": "05/08/2026",
+        "valor": "183,08",
+        "total": "183,08",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I351030.0040910",
+        "vencimento": "05/09/2026",
+        "valor": "183,08",
+        "total": "183,08",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I351030.0040910",
+        "vencimento": "05/10/2026",
+        "valor": "183,08",
+        "total": "183,08",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "330I351030.0040910",
+        "vencimento": "05/11/2026",
+        "valor": "183,08",
+        "total": "183,08",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "nome": "RAYSSA DE SOUZA GOMES",
+    "cpf": "176.485.207-96",
+    "data": "27/05/2026",
+    "email": "fernanda.thray@icloud.com",
+    "vencimento": "03/06/2026",
+    "historico": "NOME: RAYSSA DE SOUZA GOMES<BR>CPF: 176.485.207-96<BR>TÍTULO: 339I121704 - 339I121705 - 339I121707 - 339I121708 - 339I121709 - 339I121710 - 339I121711 - 339I121712<BR>VALOR TOTAL ATUALIZADO: R$ 1.643,16<BR>DESCONTO: 0% PRINCIPAL 0% JUROS 0% MULTA  <BR>VALOR PROPOSTO: R$ 1.643,16<BR>PARCELAMENTO: ENTRADA DE R$ 492,95 (DÉBITO/BOLETO) + 7X R$ 164,32 (BOLETO/CRÉDITO)<BR>VENCIMENTO: 03/06/2026<BR>ENVIAR PELO WHATS/E-MAIL:  / fernanda.thray@icloud.com<BR>OBS:<BR> Transferencia de 903 para 901",
+    "numero_cliente": "5949433",
+    "endereco": {
+      "rua": "RUA IRANI MENDES NETO,272 PARQUE AEROPORTO MACA",
+      "bairro": "PARQUE AEROPORTO",
+      "cep": "27963814",
+      "cidade": "MACA?",
+      "estado": "RJ"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "339I121712.0040911",
+        "vencimento": "03/06/2026",
+        "valor": "492,95",
+        "total": "492,95",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "339I121712.0040911",
+        "vencimento": "03/07/2026",
+        "valor": "164,32",
+        "total": "164,32",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "339I121712.0040911",
+        "vencimento": "03/08/2026",
+        "valor": "164,32",
+        "total": "164,32",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "339I121712.0040911",
+        "vencimento": "03/09/2026",
+        "valor": "164,32",
+        "total": "164,32",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "339I121712.0040911",
+        "vencimento": "03/10/2026",
+        "valor": "164,32",
+        "total": "164,32",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "339I121712.0040911",
+        "vencimento": "03/11/2026",
+        "valor": "164,32",
+        "total": "164,32",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "339I121712.0040911",
+        "vencimento": "03/12/2026",
+        "valor": "164,32",
+        "total": "164,32",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "339I121712.0040911",
+        "vencimento": "03/01/2027",
+        "valor": "164,32",
+        "total": "164,32",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "PARCELADO"
+  },
+  {
+    "Credor": "SENACR - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL-SENACRJ",
+    "Cód": "5506329",
+    "CPF / CNPJ": "083.044.517-00",
+    "Nome": "LAUDEMIRO TEIXEIRA COSTA",
+    "Situação": "A - Acordo",
+    "Último Contato": "19/05/2026",
+    "Data Acordo": "26/05/2026",
+    "U": "1",
+    "Dias": "11",
+    "AV": "4",
+    "P": "",
+    "Dados": "",
+    "numero_cliente": "5506329",
+    "endereco": {
+      "rua": "R PISTOIA 675 CS 02",
+      "bairro": "SANTA CRUZ",
+      "cep": "23590300",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "acordo": {
+      "historico_raw": "2026-05-19 12:12:25\nNome do Devedor: LAUDEMIRO TEIXEIRA COSTA\nCPF/CNPJ: 083.044.517-00\nCRE/Contrato: 310\nValor Total Atualizado: R$ 557,13\nDesconto Principal: 0,00%\nDesconto Juros: 0,00%\nDesconto Multa: 0,00%\nValor Proposto: R$ 557,13\nEntrada de: R$ 200,01\nQuantidade de Parcelas: 2\nValor das Parcelas: R$ 178,56\nData de Vencimento: 26/05/2026\nWhatsApp: 21 96768-3368\nE-mail: Ltcosta39@gmail.com\nObservações:\n Transferencia de 903 para 901",
+      "valor_total_atualizado": "R$ 557,13",
+      "valor_proposto": "R$ 557,13",
+      "vencimento_acordo": "26/05/2026",
+      "data_hora_acordo": "2026-05-19 12:12:25"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/05/2026",
+        "valor": "200,01",
+        "total": "204,28",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/06/2026",
+        "valor": "178,56",
+        "total": "178,56",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "310I1019289.0040782",
+        "vencimento": "26/07/2026",
+        "valor": "178,56",
+        "total": "178,56",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "Credor": "SENACR - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL-SENACRJ",
+    "Cód": "5925060",
+    "CPF / CNPJ": "116.112.247-80",
+    "Nome": "ANA PAULA NEVES DA SILVA",
+    "Situação": "A - Acordo",
+    "Último Contato": "20/05/2026",
+    "Data Acordo": "27/05/2026",
+    "U": "0",
+    "Dias": "10",
+    "AV": "3",
+    "P": "",
+    "Dados": "",
+    "numero_cliente": "5925060",
+    "endereco": {
+      "rua": "RUA PEDRO ROSA,29 TIJUCA RIO DE JANEIRO-RJ",
+      "bairro": "TIJUCA",
+      "cep": "20521480",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "acordo": {
+      "historico_raw": "2026-05-20 10:12:37\nNome do Devedor: ANA PAULA NEVES DA SILVA\nCPF/CNPJ: 116.112.247-80\nCRE/Contrato: 130I668315\nValor Total Atualizado: R$ 216,39\nDesconto Principal: 0,00%\nDesconto Juros: 100,00%\nDesconto Multa: 100,00%\nValor Proposto: R$ 182,25\nData de Vencimento: 27/05/2026\nWhatsApp: 21 96503-7397\nE-mail: anapaulanevesdosal48@gmail.com\nObservações:\n Transferencia de 967 para 901",
+      "valor_total_atualizado": "R$ 216,39",
+      "valor_proposto": "R$ 182,25",
+      "vencimento_acordo": "27/05/2026",
+      "data_hora_acordo": "2026-05-20 10:12:37"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "130I668315.0040802",
+        "vencimento": "27/05/2026",
+        "valor": "182,25",
+        "total": "186,07",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "Credor": "SENACR - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL-SENACRJ",
+    "Cód": "5929254",
+    "CPF / CNPJ": "135.769.957-30",
+    "Nome": "DAYANNE LIMA DE SOUZA",
+    "Situação": "A - Acordo",
+    "Último Contato": "29/05/2026",
+    "Data Acordo": "05/06/2026",
+    "U": "0",
+    "Dias": "1",
+    "AV": "6",
+    "P": "",
+    "Dados": "",
+    "numero_cliente": "5929254",
+    "endereco": {
+      "rua": "ESTRADA DO GALEAO 1583 201",
+      "bairro": "JARDIM GUANABARA",
+      "cep": "21931385",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "acordo": {
+      "historico_raw": "2026-05-29 14:15:07\nNOME: DAYANNE LIMA DE SOUZA\nCPF: 135.769.957-30\nTÍTULO: 500I667035 - 500I667036\nVALOR TOTAL ATUALIZADO: R$ 469,89\nDESCONTO: 50% PRINCIPAL 100% JUROS 0% MULTA  \nVALOR PROPOSTO:R$ 300,12\nVENCIMENTO: 05/06/2026\nENVIAR PELO WHATS/E-MAIL: 21984043890 / dayannlima@outlook.com.br\nOBS:\n Transferencia de 903 para 901",
+      "nome_acordo": "DAYANNE LIMA DE SOUZA",
+      "cpf_acordo": "135.769.957-30",
+      "titulo": "500I667035 - 500I667036",
+      "valor_total_atualizado": "R$ 469,89",
+      "desconto": "50% PRINCIPAL 100% JUROS 0% MULTA",
+      "valor_proposto": "R$ 300,12",
+      "vencimento_acordo": "05/06/2026",
+      "email_whats": "21984043890 / dayannlima@outlook.com.br",
+      "obs": "Transferencia de 903 para 901",
+      "data_hora_acordo": "2026-05-29 14:15:07"
+    },
+    "novacao": [],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "Credor": "SENACR - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL-SENACRJ",
+    "Cód": "5929271",
+    "CPF / CNPJ": "139.173.757-10",
+    "Nome": "JEFFERSON LIMA DE JESUS",
+    "Situação": "A - Acordo",
+    "Último Contato": "21/05/2026",
+    "Data Acordo": "28/05/2026",
+    "U": "0",
+    "Dias": "9",
+    "AV": "2",
+    "P": "",
+    "Dados": "",
+    "numero_cliente": "5929271",
+    "endereco": {
+      "rua": "RUA JOLIVA DA FONSECA,291 CASA BENTO RIBEIRO RIO",
+      "bairro": "BENTO RIBEIRO",
+      "cep": "21340080",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "acordo": {
+      "historico_raw": "2026-05-21 08:53:00\nNome do Devedor: JEFFERSON LIMA DE JESUS\nCPF/CNPJ: 139.173.757-10\nCRE/Contrato: 500I605427\nValor Total Atualizado: R$ 1.228,09\nDesconto Principal: 50,00%\nDesconto Juros: 100,00%\nDesconto Multa: 100,00%\nValor Proposto: R$ 606,72\nData de Vencimento: 28/05/2026\nWhatsApp: 21990572845\nE-mail: jefferson.l.djesus@gmail.com\nObservações:\n Transferencia de 967 para 901",
+      "valor_total_atualizado": "R$ 1.228,09",
+      "valor_proposto": "R$ 606,72",
+      "vencimento_acordo": "28/05/2026",
+      "data_hora_acordo": "2026-05-21 08:53:00"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "500I605427.0040828",
+        "vencimento": "28/05/2026",
+        "valor": "606,72",
+        "total": "619,25",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "Credor": "SENACR - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL-SENACRJ",
+    "Cód": "5929303",
+    "CPF / CNPJ": "145.466.457-67",
+    "Nome": "JACANAN PEREIRA",
+    "Situação": "A - Acordo",
+    "Último Contato": "21/05/2026",
+    "Data Acordo": "28/05/2026",
+    "U": "0",
+    "Dias": "9",
+    "AV": "2",
+    "P": "",
+    "Dados": "",
+    "numero_cliente": "5929303",
+    "endereco": {
+      "rua": "RUA VIUVA RITA LEITE,SN LT 10 QD 26 PARQUE JOAO",
+      "bairro": "PARQUE JOAO PESSOA",
+      "cep": "25220014",
+      "cidade": "DUQUE DE CAXIAS",
+      "estado": "RJ"
+    },
+    "acordo": {
+      "historico_raw": "2026-05-21 09:02:38\nNome do Devedor: JACANAN PEREIRA\nCPF/CNPJ: 145.466.457-67\nCRE/Contrato: 500I603767\nValor Total Atualizado: R$ 207,72\nDesconto Principal: 0,00%\nDesconto Juros: 100,00%\nDesconto Multa: 100,00%\nValor Proposto: R$ 128,43\nData de Vencimento: 28/05/2026\nWhatsApp: 21969388296\nE-mail: felipejasanan@gmail.com\nObservações:\n Transferencia de 967 para 901",
+      "valor_total_atualizado": "R$ 207,72",
+      "valor_proposto": "R$ 128,43",
+      "vencimento_acordo": "28/05/2026",
+      "data_hora_acordo": "2026-05-21 09:02:38"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "500I603767.0040829",
+        "vencimento": "28/05/2026",
+        "valor": "128,43",
+        "total": "131,09",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  },
+  {
+    "Credor": "SENACR - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL-SENACRJ",
+    "Cód": "5929717",
+    "CPF / CNPJ": "833.694.307-20",
+    "Nome": "MARCOS FERREIRA DE MENEZES",
+    "Situação": "A - Acordo",
+    "Último Contato": "29/05/2026",
+    "Data Acordo": "02/06/2026",
+    "U": "0",
+    "Dias": "1",
+    "AV": "3",
+    "P": "",
+    "Dados": "",
+    "numero_cliente": "5929717",
+    "endereco": {
+      "rua": "RUA ENGENHEIRO GAMA LOBO 426 APARTAMENTO 101",
+      "bairro": "VILA ISABEL",
+      "cep": "20551100",
+      "cidade": "RIO DE JANEIRO",
+      "estado": "RJ"
+    },
+    "acordo": {
+      "historico_raw": "2026-01-28 10:39:49\nNOME: MARCOS FERREIRA DE MENEZES\nCPF: 833.694.307-20\nTÍTULO: 500I642166 ; 500I642167 ; 500I642168 ; \t500I642169 ; 500I642170 ; 500I642171 ; 500I642172 ; \t500I642173 ; 500I642174 ; 500I642175 ; 500I642176 ; \t500I642177 ; 500I642178 ; 500I642179 ; \t500I642180 ; \t500I642181\nVALOR TOTAL ATUALIZADO: R$ 5.889,70\nDESCONTO: 100% PRINCIPAL 100% JUROS 100% MULTA  \nVALOR PROPOSTO: R$ 2.788,99\nPARCELAMENTO: ENTRADA DE R$ 836,70 (DÉBITO/BOLETO) + 6X R$ 325,38 (BOLETO/CRÉDITO)\nVENCIMENTO: 04/02/2026\nENVIAR PELO WHATS/E-MAIL: 21 98525-4931 / marcus.dasaude@gmail.com\nOBS:\n Transferencia de 967 para 901",
+      "nome_acordo": "MARCOS FERREIRA DE MENEZES",
+      "cpf_acordo": "833.694.307-20",
+      "titulo": "500I642166 ; 500I642167 ; 500I642168 ; \t500I642169 ; 500I642170 ; 500I642171 ; 500I642172 ; \t500I642173 ; 500I642174 ; 500I642175 ; 500I642176 ; \t500I642177 ; 500I642178 ; 500I642179 ; \t500I642180 ; \t500I642181",
+      "valor_total_atualizado": "R$ 5.889,70",
+      "desconto": "100% PRINCIPAL 100% JUROS 100% MULTA",
+      "valor_proposto": "R$ 2.788,99",
+      "vencimento_acordo": "04/02/2026",
+      "email_whats": "21 98525-4931 / marcus.dasaude@gmail.com",
+      "obs": "Transferencia de 967 para 901",
+      "data_hora_acordo": "2026-01-28 10:39:49"
+    },
+    "novacao": [
+      {
+        "credor": "SENACR",
+        "titulo": "500I642181.0038946",
+        "vencimento": "04/03/2026",
+        "valor": "325,38",
+        "total": "341,33",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "500I642181.0038946",
+        "vencimento": "04/04/2026",
+        "valor": "325,38",
+        "total": "337,96",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "500I642181.0038946",
+        "vencimento": "04/05/2026",
+        "valor": "325,38",
+        "total": "334,71",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "500I642181.0038946",
+        "vencimento": "04/06/2026",
+        "valor": "325,38",
+        "total": "325,38",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "500I642181.0038946",
+        "vencimento": "04/07/2026",
+        "valor": "325,38",
+        "total": "325,38",
+        "tc": "NOV"
+      },
+      {
+        "credor": "SENACR",
+        "titulo": "500I642181.0038946",
+        "vencimento": "04/08/2026",
+        "valor": "325,38",
+        "total": "325,38",
+        "tc": "NOV"
+      }
+    ],
+    "tipo_acordo": "VISTA"
+  }
+]
